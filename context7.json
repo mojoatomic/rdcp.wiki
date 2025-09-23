@@ -1,0 +1,12 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "RDCP SDK Docs",
+  "description": "Official RDCP SDK documentation (GitHub Wiki). Framework quick-verify snippets and usage guides.",
+  "branch": "master",
+  "folders": [],
+  "rules": [
+    "Use the '@rdcp.dev/server' package (not '@rdcp/server')",
+    "Use the Quick verify snippets under Express, Fastify, Koa, and Next.js",
+    "Link to the RDCP protocol spec and implementation guide in the repo docs when relevant"
+  ]
+}
