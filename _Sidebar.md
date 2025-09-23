@@ -12,6 +12,7 @@
 - [Security Levels](Authentication-Setup#security-levels)
 
 ### 🔧 Advanced Usage
+- [Technical Analysis](rdcp-technical-analysis.md)
 - [Migration Guide](Migration-Guide.md)
 - [Multi-Tenancy](Authentication-Setup#multi-tenancy-support)
 - [Performance Metrics](Basic-Usage#performance-considerations)

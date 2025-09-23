@@ -82,6 +82,41 @@ OTEL   → Observability data standard
 RDCP   → Operational control standard
 ```
 
+### Universal Service Discovery (environment-wide inventory)
+
+Any RDCP-compliant service exposes a well-known discovery endpoint that describes its protocol support and capabilities. This is intended to be machine-readable so tools can enumerate, reason about, and (subject to policy) act upon what services can do at runtime.
+
+```bash
+# Any service can advertise what it supports at runtime
+curl -sS https://payment-service/.well-known/rdcp
+curl -sS https://user-service/.well-known/rdcp
+curl -sS https://auth-service/.well-known/rdcp
+
+# Category-level details are available via service discovery
+curl -sS https://payment-service/rdcp/v1/discovery
+```
+
+What this enables in practice:
+- Environment-wide inventory: a collector can query a list of service base URLs (from DNS, service registry, Kubernetes, config management, etc.), call `/.well-known/rdcp` and `/rdcp/v1/discovery`, and assemble a current map of controllable categories and states per service.
+- Policy-aware visibility: combined with multi-tenancy and authentication, the same endpoint can present tenant-scoped capabilities. With no credentials you may see generic metadata; with appropriate tenant-scoped credentials you see the subset applicable to that tenant.
+- Operational safety: discovery is read-only and subject to the same rate limiting and auth as other endpoints. Control operations remain gated behind authentication/authorization and are audited.
+
+Typical usage pattern for a control or inventory tool:
+1) Obtain a list of candidate services (by environment, cluster, namespace, or tag).
+2) For each service, GET `/.well-known/rdcp` to confirm protocol support and collect endpoints, security levels, and capabilities.
+3) Optionally, GET `/rdcp/v1/discovery` for category-level details (debug categories, current state, descriptions).
+4) Persist the results as an inventory for incident response, audits, or change planning.
+5) When a change is required, issue a control request to `/rdcp/v1/control` with tenant-scoped credentials and respect RateLimit headers and audit policies.
+
+Scope and boundaries:
+- RDCP does not provide service location or discovery of hostnames; it standardizes capability discovery and control semantics once you know where a service is.
+- Responses reflect deployment policy: authentication, authorization, multi-tenancy, rate limits, and audit configuration are all enforced by each service.
+- This is transport- and framework-agnostic: any service that can expose HTTP endpoints can implement RDCP, regardless of language or runtime.
+
+Why it matters (neutral framing):
+- Observability answers "what is happening"; RDCP surfaces "what is controllable now" and provides a standard way to change behavior safely.
+- This reduces bespoke admin interfaces and per-service scripts by providing a consistent protocol surface for discovery and control across services and environments.
+
 ## Implementation Analysis
 
 ### Test Coverage Verification
