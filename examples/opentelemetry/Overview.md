@@ -39,7 +39,7 @@ rdcp.debug.database('User query executed', {
 
 ### Step 1: Install (30 seconds)
 ```bash
-npm install @rdcp/server @rdcp.dev/otel-plugin @opentelemetry/api
+npm install @rdcp.dev/server @rdcp.dev/otel-plugin @opentelemetry/api
 ```
 
 ### Step 2: Enable Correlation (2 minutes)
@@ -47,22 +47,42 @@ npm install @rdcp/server @rdcp.dev/otel-plugin @opentelemetry/api
 // Add these 3 lines to your existing RDCP setup
 const { setupRDCPWithOpenTelemetry } = require('@rdcp.dev/otel-plugin')
 
-// Your existing RDCP client
-const rdcp = new RDCPClient({ /* your config */ })
-
-// Magic happens here - one line enables trace correlation
-setupRDCPWithOpenTelemetry(rdcp)
+// One line enables trace correlation (uses active OpenTelemetry spans)
+setupRDCPWithOpenTelemetry()
 ```
 
-### Step 3: Verify It Works (1 minute)
+### Step 3: Verify It Works (1–2 minutes)
 ```javascript
-// Your existing debug calls now include trace context automatically
-rdcp.debug.api('Processing user request', { userId: req.userId })
-rdcp.debug.database('Query executed', { table: 'users', duration: '23ms' })
-rdcp.debug.cache('Cache miss', { key: 'user:123', ttl: 3600 })
+import { NodeSDK } from '@opentelemetry/sdk-node'
+import { trace } from '@opentelemetry/api'
+import { setupRDCPWithOpenTelemetry } from '@rdcp.dev/otel-plugin'
+import { enableDebugCategories, debug } from '@rdcp.dev/server'
 
-// Check your logs - you'll see trace IDs automatically added!
+// Start a minimal OpenTelemetry SDK (dev verification)
+const sdk = new NodeSDK()
+await sdk.start()
+
+// Enable RDCP ↔ OTel correlation
+setupRDCPWithOpenTelemetry()
+
+// Turn on a debug category so logs emit
+enableDebugCategories(['DATABASE'])
+
+// Create an active span and emit a RDCP debug log
+trace.getTracer('verify').startActiveSpan('sample-span', span => {
+  debug.database('Query executed', { sql: 'SELECT 1' })
+  span.end()
+})
+
+// Expected console output includes a trace suffix like:
+// 🔌 [DB] [trace:90abcdef] Query executed [ { sql: 'SELECT 1' } ]
 ```
+
+Troubleshooting
+- Ensure a tracer provider is initialized (e.g., NodeSDK.start() or your own provider)
+- Make sure a debug category is enabled (e.g., enableDebugCategories(['DATABASE']))
+- Check console output for the [trace:xxxxxxxx] suffix; if missing, verify your OpenTelemetry span is active
+- In production, confirm exporter setup (OTLP/HTTP, etc.) and that traces appear in your backend
 
 ### Step 4: Connect Your Backend (5 minutes)
 Choose your observability backend:
@@ -108,7 +128,7 @@ Choose your observability backend:
 ### Express.js (Most Popular)
 ```javascript
 const express = require('express')
-const { RDCPClient } = require('@rdcp/server')
+const { RDCPClient } = require('@rdcp.dev/server')
 const { setupRDCPWithOpenTelemetry } = require('@rdcp.dev/otel-plugin')
 
 const app = express()
