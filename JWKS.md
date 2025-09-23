@@ -31,6 +31,33 @@ const mw = adapters.express.createRDCPMiddleware({
 })
 ```
 
+## JWKS Client Quickstart
+
+Use the built-in JWKS client to fetch and cache keys efficiently with ETag and optional TTL/background refresh.
+
+```ts path=null start=null
+import { createJwksFetcher } from '@rdcp.dev/server'
+
+// Production-friendly defaults: TTL + persisted file cache + background refresh
+const jwksClient = createJwksFetcher({
+  ttlMs: 60_000,             // serve from cache for up to 60s
+  cachePath: '.rdcp-cache',  // persist across restarts
+  refreshThresholdMs: 10_000 // refresh in background when <10s remain
+})
+
+const { jwks, etag, fromCache } = await jwksClient.fetch('https://issuer.example.com')
+// jwks.keys -> array of JWKs; etag if server provided; fromCache indicates cache usage
+```
+
+Options summary:
+- ttlMs: serve from local cache while fresh (no network)
+- cachePath: enable persisted file cache across process restarts
+- cache: supply a custom store (e.g., Redis, DynamoDB, Vercel KV) instead of cachePath
+- refreshThresholdMs: non-blocking refresh when nearing TTL expiry
+- ETag/304: conditional GET; 304 returns cached body without extending TTL
+
+See also: [JWKS Cache Stores (Production Patterns)](JWKS-Cache-Stores.md) for Redis, DynamoDB, Vercel KV, K8s Secrets, encryption-at-rest, metrics, and multi-region patterns.
+
 ## Security notes
 - Only asymmetric public keys are published (RSA/EC). Symmetric keys (HS256) are never exposed.
 - Keys in previous rotation state are included only within the configured grace window.
