@@ -36,6 +36,8 @@ RDCP → Operational control standard
 
 RDCP aims to serve as a general-purpose operational control primitive that complements monitoring and configuration systems. It fills a practical gap between observing systems and safely changing their behavior at runtime.
 
+See also: [[rdcp-technical-analysis#universal-service-discovery-environment-wide-inventory|Universal Service Discovery]] — how services advertise capabilities for environment-wide inventory and tooling.
+
 ### Core Use Cases
 
 **🔧 Performance & Profiling Controls**
@@ -116,6 +118,7 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 - [Implementation Status](Implementation-Status.md) — current state, demos, and observability
 - [Proof of Capabilities (Test Evidence & Demo Commands)](Proof-of-Capabilities.md)
   - One-liner: `npm run demo:proof` (start demo app first: `npm run dev --prefix packages/rdcp-demo-app`)
+- [[rdcp-technical-analysis#universal-service-discovery-environment-wide-inventory|Universal Service Discovery]] (in-depth)
 
 ### Getting Started
 - **[Installation](Installation.md)** - Install and setup the RDCP SDK
