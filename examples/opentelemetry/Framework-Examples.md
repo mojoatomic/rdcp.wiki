@@ -9,6 +9,35 @@ Each example includes:
 - ✅ Docker setup for easy testing
 - ✅ Environment configuration
 
+### Quick verify (works with Express, Fastify, Koa)
+
+CommonJS:
+```javascript
+const { trace } = require('@opentelemetry/api')
+const { debug, enableDebugCategories } = require('@rdcp.dev/server')
+
+enableDebugCategories(['DATABASE'])
+trace.getTracer('verify').startActiveSpan('sample-span', span => {
+  debug.database('Query executed', { sql: 'SELECT 1' })
+  span.end()
+})
+// Expect console output with [trace:xxxxxxxx] suffix
+```
+
+ESM (Next.js/app):
+```javascript
+import { trace } from '@opentelemetry/api'
+import { debug, enableDebugCategories } from '@rdcp.dev/server'
+
+enableDebugCategories(['DATABASE'])
+trace.getTracer('verify').startActiveSpan('sample-span', span => {
+  debug.database('Query executed', { sql: 'SELECT 1' })
+  span.end()
+})
+```
+
+Also see README quick verify: https://github.com/mojoatomic/rdcp
+
 ---
 
 ## Express.js - Most Popular Choice
@@ -37,7 +66,7 @@ sdk.start()
 
 // Now import your application code
 const express = require('express')
-const { debug, enableDebugCategories } = require('@rdcp/server')
+const { debug, enableDebugCategories } = require('@rdcp.dev/server')
 const { setupRDCPWithOpenTelemetry } = require('@rdcp.dev/otel-plugin')
 
 const app = express()
@@ -172,7 +201,7 @@ app.listen(port, () => {
   },
   "dependencies": {
     "express": "^4.18.2",
-    "@rdcp/server": "latest",
+    "@rdcp.dev/server": "latest",
 "@rdcp.dev/otel-plugin": "latest",
     "@opentelemetry/sdk-node": "^0.45.0",
     "@opentelemetry/api": "^1.6.0",
@@ -253,7 +282,7 @@ export async function register() {
 
 **📁 File: `lib/rdcp.js` (RDCP Client Setup)**
 ```javascript
-import { debug, enableDebugCategories } from '@rdcp/server'
+import { debug, enableDebugCategories } from '@rdcp.dev/server'
 import { setupRDCPWithOpenTelemetry } from '@rdcp.dev/otel-plugin'
 
 // Enable categories in development
@@ -473,7 +502,7 @@ module.exports = nextConfig
     "next": "14.0.0",
     "react": "^18",
     "react-dom": "^18",
-    "@rdcp/server": "latest",
+    "@rdcp.dev/server": "latest",
 "@rdcp.dev/otel-plugin": "latest",
     "@opentelemetry/sdk-node": "^0.45.0",
     "@opentelemetry/api": "^1.6.0",
@@ -510,7 +539,7 @@ sdk.start()
 
 // Now import application code
 const fastify = require('fastify')({ logger: true })
-const { debug, enableDebugCategories } = require('@rdcp/server')
+const { debug, enableDebugCategories } = require('@rdcp.dev/server')
 const { setupRDCPWithOpenTelemetry } = require('@rdcp.dev/otel-plugin')
 
 // Initialize RDCP with OpenTelemetry
@@ -706,7 +735,7 @@ sdk.start()
 const Koa = require('koa')
 const Router = require('@koa/router')
 const bodyParser = require('koa-bodyparser')
-const { debug, enableDebugCategories } = require('@rdcp/server')
+const { debug, enableDebugCategories } = require('@rdcp.dev/server')
 const { setupRDCPWithOpenTelemetry } = require('@rdcp.dev/otel-plugin')
 
 const app = new Koa()
