@@ -6,13 +6,35 @@
 [![CI](https://img.shields.io/badge/CI-GitHub%20Actions-inactive)](../TESTING-SUMMARY.md)
 [![Protocol Compliance](https://img.shields.io/badge/RDCP-v1.0%20Compliant-green)](https://github.com/mojoatomic/rdcp/blob/main/PROTOCOL-COMPLIANCE-REPORT.md)
 
-> New: Read the in-depth RDCP Technical Analysis and Architecture Overview → [RDCP Technical Analysis](rdcp-technical-analysis.md)
+> New: Read the in-depth RDCP Technical Analysis and Architecture Overview [[rdcp-technical-analysis]]
 
 ## What is RDCP SDK?
 
-**RDCP** stands for **Runtime Debug Control Protocol** - a standardized HTTP-based protocol for controlling configurable behaviors in distributed applications at runtime.
+**RDCP** stands for **Runtime Debug Control Protocol** — a standardized HTTP-based protocol for controlling configurable behaviors in distributed applications at runtime.
 
 While RDCP started as a protocol for debug logging control, it has evolved into enterprise-grade runtime system control infrastructure. The protocol defines 5 required endpoints (discovery, control, status, health, plus protocol discovery) that allow external tools to enable/disable categorized behaviors without requiring application restarts.
+
+### Infrastructure Control Plane
+- Kubernetes = Container Control Plane
+- Istio = Service Mesh Control Plane
+- RDCP = Application Behavior Control Plane
+
+### Network effect potential
+Once services are RDCP-compliant:
+- ANY admin tool can work with ANY service
+- ANY incident response system can control ANY application
+- ANY compliance system can audit ANY behavior
+- ANY monitoring tool can dynamically enable debugging
+
+### Standards positioning
+```
+HTTP → Web communication standard
+gRPC → RPC communication standard
+OTEL → Observability data standard
+RDCP → Operational control standard
+```
+
+RDCP aims to serve as a general-purpose operational control primitive that complements monitoring and configuration systems. It fills a practical gap between observing systems and safely changing their behavior at runtime.
 
 ### Core Use Cases
 
