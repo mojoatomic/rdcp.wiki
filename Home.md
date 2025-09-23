@@ -6,6 +6,8 @@
 [![CI](https://img.shields.io/badge/CI-GitHub%20Actions-inactive)](../TESTING-SUMMARY.md)
 [![Protocol Compliance](https://img.shields.io/badge/RDCP-v1.0%20Compliant-green)](https://github.com/mojoatomic/rdcp/blob/main/PROTOCOL-COMPLIANCE-REPORT.md)
 
+> New: Read the in-depth RDCP Technical Analysis and Architecture Overview → [RDCP Technical Analysis](rdcp-technical-analysis.md)
+
 ## What is RDCP SDK?
 
 **RDCP** stands for **Runtime Debug Control Protocol** - a standardized HTTP-based protocol for controlling configurable behaviors in distributed applications at runtime.
@@ -49,11 +51,11 @@ The RDCP SDK provides a complete implementation of RDCP v1.0, making it easy to 
 ## Quick Start
 
 ```bash
-npm install @rdcp/server
+npm install @rdcp.dev/server
 ```
 
 ```javascript
-const { adapters, auth } = require('@rdcp/server')
+const { adapters, auth } = require('@rdcp.dev/server')
 const express = require('express')
 
 const app = express()
