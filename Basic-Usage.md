@@ -11,7 +11,7 @@ Example (Express):
 
 ```ts
 import express from 'express'
-import { adapters, auth } from '@rdcp/server'
+import { adapters, auth } from '@rdcp.dev/server'
 
 const app = express()
 app.use(express.json())
@@ -58,7 +58,7 @@ The fastest way to get RDCP endpoints working:
 
 ```javascript
 const express = require('express')
-const { adapters, auth } = require('@rdcp/server')
+const { adapters, auth } = require('@rdcp.dev/server')
 
 const app = express()
 app.use(express.json())

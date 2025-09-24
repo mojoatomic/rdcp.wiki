@@ -109,7 +109,7 @@ The SDK includes full TypeScript type definitions:
 
 ```typescript
 import { adapters, auth } from '@rdcp.dev/server'
-import type { RDCPClientConfig, ControlRequest } from '@rdcp/server'
+import type { RDCPClientConfig, ControlRequest } from '@rdcp.dev/server'
 
 const middleware = adapters.express.createRDCPMiddleware({
   authenticator: auth.validateRDCPAuth
@@ -206,12 +206,12 @@ Test your specific framework integration:
 ```javascript
 // For Express
 const express = require('express')
-const { adapters } = require('@rdcp/server')
+const { adapters } = require('@rdcp.dev/server')
 console.log('Express adapter:', !!adapters.express)
 
 // For Fastify
 const fastify = require('fastify')
-const { adapters } = require('@rdcp/server')  
+const { adapters } = require('@rdcp.dev/server')  
 console.log('Fastify adapter:', !!adapters.fastify)
 ```
 
