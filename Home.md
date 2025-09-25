@@ -108,8 +108,17 @@ app.listen(3000)
 // GET  /rdcp/v1/health
 ```
 
-## What's New (2025-09-20)
+## What's New (2025-09-25)
 
+- RDCP v1.0/v2.0 delivers a complete runtime control ecosystem:
+  - @rdcp.dev/client 1.0.0 — control applications (Node 18+, native fetch)
+  - @rdcp.dev/server 2.1.0 — target applications (adapters/endpoints/auth)
+  - @rdcp.dev/core 1.0.0 — shared protocol definitions (schemas, constants, error codes)
+  - OpenTelemetry integration — end-to-end trace correlation of control operations
+- End-to-end developer workflows: programmatic control via client SDK (no more curl-first examples)
+- Updated install snippets and docs; demo app integration with client SDK is tracked
+
+Previous highlights (2025-09-20)
 - New error code: RDCP_REQUEST_ID_INVALID (400) for malformed X-RDCP-Request-ID headers
 - Adapters now always echo the correlation header as X-Request-Id on all RDCP responses; a UUID is generated when the client does not supply X-RDCP-Request-ID
 - RateLimit draft-7 headers (RateLimit, RateLimit-Policy, RateLimit-Remaining, RateLimit-Reset) are emitted consistently across adapters when enabled; 429 responses include Retry-After and structured error details
