@@ -4,7 +4,7 @@ This guide covers installing and setting up the RDCP SDK in your Node.js applica
 
 ## Requirements
 
-- **Node.js**: 16.0.0 or higher
+- **Node.js**: 18.0.0 or higher (native fetch in client SDK)
 - **Package Manager**: npm, yarn, or pnpm  
 - **Framework**: Express 4.18+, Fastify 4.0+, Koa 2.0+, or Next.js 13+
 

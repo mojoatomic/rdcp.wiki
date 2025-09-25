@@ -2,7 +2,9 @@
 
 **Complete JavaScript/TypeScript SDK for Runtime Debug Control Protocol v1.0**
 
-[![npm version](https://badge.fury.io/js/@rdcp%2Fserver.svg)](https://badge.fury.io/js/@rdcp%2Fserver)
+[![npm: @rdcp.dev/core](https://img.shields.io/npm/v/%40rdcp.dev/core?label=%40rdcp.dev%2Fcore)](https://www.npmjs.com/package/@rdcp.dev/core)
+[![npm: @rdcp.dev/client](https://img.shields.io/npm/v/%40rdcp.dev/client?label=%40rdcp.dev%2Fclient)](https://www.npmjs.com/package/@rdcp.dev/client)
+[![npm: @rdcp.dev/server](https://img.shields.io/npm/v/%40rdcp.dev/server?label=%40rdcp.dev%2Fserver)](https://www.npmjs.com/package/@rdcp.dev/server)
 [![CI](https://img.shields.io/badge/CI-GitHub%20Actions-inactive)](../TESTING-SUMMARY.md)
 [![Protocol Compliance](https://img.shields.io/badge/RDCP-v1.0%20Compliant-green)](https://github.com/mojoatomic/rdcp/blob/main/PROTOCOL-COMPLIANCE-REPORT.md)
 
@@ -75,7 +77,12 @@ The RDCP SDK provides a complete implementation of RDCP v1.0, making it easy to 
 ## Quick Start
 
 ```bash
+# Server SDK (adapters, endpoints, auth)
 npm install @rdcp.dev/server
+# Client SDK (fetch-based)
+npm install @rdcp.dev/client
+# Core (protocol constants, error codes, schemas)
+npm install @rdcp.dev/core
 ```
 
 ```javascript

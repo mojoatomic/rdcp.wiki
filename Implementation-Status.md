@@ -1,6 +1,6 @@
 # Implementation Status
 
-Last updated: 2025-09-20
+Last updated: 2025-09-25
 
 ## Current Snapshot (Demo + Observability)
 - ✅ In-memory Jaeger demo validated (Dependencies graph visible)
@@ -33,8 +33,8 @@ This page documents the current implementation status based on actual testing.
 
 ```javascript
 // ✅ Both import methods work perfectly
-const { adapters, auth } = require('@rdcp/server')    // CommonJS
-import { adapters, auth } from '@rdcp/server'         // ESM
+const { adapters, auth } = require('@rdcp.dev/server')    // CommonJS
+import { adapters, auth } from '@rdcp.dev/server'         // ESM
 
 // ✅ Create middleware with any authentication level
 const middleware = adapters.express.createRDCPMiddleware({
@@ -127,7 +127,7 @@ All major functionality works correctly:
 
 ```javascript
 // ✅ Installation and imports work
-npm install @rdcp/server
+npm install @rdcp.dev/server
 
 // ✅ CommonJS usage
 const { adapters, auth } = require('@rdcp/server')
@@ -137,7 +137,7 @@ app.use(adapters.express.createRDCPMiddleware({
 }))
 
 // ✅ ESM usage  
-import { adapters, auth } from '@rdcp/server'
+import { adapters, auth } from '@rdcp.dev/server'
 const app = express()
 app.use(adapters.express.createRDCPMiddleware({
   authenticator: auth.validateRDCPAuth
