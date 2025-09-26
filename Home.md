@@ -136,7 +136,9 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
   - One-liner: `npm run demo:proof` (start demo app first: `npm run dev --prefix packages/rdcp-demo-app`)
 - [[rdcp-technical-analysis#universal-service-discovery-environment-wide-inventory|Universal Service Discovery]] (in-depth)
 
-### Getting Started
+## Getting Started
+
+- [[Client SDK Demo|Client-SDK-Demo]]
 - **[Installation](Installation.md)** - Install and setup the RDCP SDK
 - **[Basic Usage](Basic-Usage.md)** - Quick integration examples for all supported frameworks
 - **[Rate Limiting](Rate-Limiting.md)** - Configuration, standard headers, and structured error details

@@ -155,6 +155,23 @@ rdcp.debug.database('Query executed', {
 
 ---
 
+## How to trace RDCP control operations (Client SDK)
+
+The demo app configures an OpenTelemetry-aware trace provider. The server SDK enriches debug logs with trace correlation when available.
+
+- In the demo app, set the trace provider via:
+
+```ts path=null start=null
+import { setTraceProvider } from '@rdcp.dev/server'
+import { OpenTelemetryProvider } from '@rdcp.dev/otel-plugin'
+
+setTraceProvider(new OpenTelemetryProvider())
+```
+
+- Then drive control operations with the client; traces and logs will include correlation.
+
+See tests/opentelemetry.test.ts for examples.
+
 ## 🎯 Enterprise Customer Benefits
 
 ### Flexibility
