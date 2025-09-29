@@ -129,11 +129,11 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 ## Documentation
 
 ### Start Here
-- [Quick Start Guide](Quick-Start-Guide.md) — fresh-clone setup, build, and launch instructions (demo + admin)
-- [Architecture Overview](Architecture-Overview.md) — how the core, client, admin UI, and admin app fit together
-- [Demo Scenarios](Demo-Scenarios.md) — guided flows for Admin UI and Client SDK
-- [Validation Scripts](Validation-Scripts.md) — headless data-layer validation (discovery/status + AdminUISpec)
-- [Troubleshooting](Troubleshooting.md) — build/ESM/Jest configuration issues and fixes
+- [[Quick-Start-Guide|Quick Start Guide]] — fresh-clone setup, build, and launch instructions (demo + admin)
+- [[Architecture-Overview|Architecture Overview]] — how the core, client, admin UI, and admin app fit together
+- [[Demo-Scenarios|Demo Scenarios]] — guided flows for Admin UI and Client SDK
+- [[Validation-Scripts|Validation Scripts]] — headless data-layer validation (discovery/status + AdminUISpec)
+- [[Troubleshooting|Troubleshooting]] — build/ESM/Jest configuration issues and fixes
 
 #### More Resources
 - [AI Agent Quick Reference](AI-Agent-Quick-Reference.md) — copy/paste setup for agents and automation
