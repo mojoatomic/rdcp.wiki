@@ -76,3 +76,29 @@ Notes
 ## Quick validation
 - You should see JSON at `/.well-known/rdcp` and at `/admin/spec` + `/admin/json`.
 - If UI returns 500 about react-dom, see [Troubleshooting](Troubleshooting).
+
+### RDCP Admin Interface — User Guide
+The interface has three main sections:
+
+1) Data Access Links (top)
+- "Raw JSON (discovery + status)" — View the underlying RDCP protocol responses
+- "AdminUISpec JSON (headless builder)" — See the generated Admin UI specification
+
+2) Debug Category Controls (middle)
+- Seven checkboxes for debug categories: `DATABASE`, `API_ROUTES`, `QUERIES`, `REPORTS`, `CACHE`, `AUTH`, `INTEGRATIONS`
+- Check boxes to select which categories you want to control
+- All checkboxes are initially unchecked (disabled state)
+
+3) Control Panel (bottom)
+- Status — shows current server state with timestamp
+- Action dropdown — choose the operation: `enable`, `disable`, `toggle`, or `reset`
+- Apply button — execute the selected action on the checked categories
+
+How to use:
+1. Check one or more debug category boxes
+2. Select an action from the dropdown (default: `enable`)
+3. Click "Apply"
+4. Watch the Status timestamp update to reflect the change
+5. Visit the JSON links to see the actual protocol state changes
+
+Tip: Try both `enable` and `disable` actions to observe the state toggling live.
