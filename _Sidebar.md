@@ -48,4 +48,4 @@
 
 **Version**: 1.0.0  
 **Protocol**: RDCP v1.0  
-**License**: ISC
+**License**: Apache-2.0

@@ -34,7 +34,7 @@ This guide covers how to prepare and publish the RDCP SDK to NPM for production 
 
 - [ ] **Package name available**: `@rdcp/server` (check `npm info @rdcp/server`)
 - [ ] **Version strategy**: Using semantic versioning (1.0.0)
-- [ ] **License**: ISC (suitable for open source)
+- [ ] **License**: Apache-2.0 (suitable for open source)
 - [ ] **Main entry points**: Properly configured exports
 - [ ] **Node.js compatibility**: >=14.0.0 (covers 95% of production environments)
 - [ ] **Peer dependencies**: Framework versions specified

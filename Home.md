@@ -235,7 +235,7 @@ See [Protocol Compliance Report](https://github.com/mojoatomic/rdcp/blob/main/PR
 
 ## License
 
-MIT License - see [LICENSE](https://github.com/mojoatomic/rdcp/blob/main/LICENSE) file for details.
+Apache License 2.0 — see [LICENSE](https://github.com/mojoatomic/rdcp/blob/main/LICENSE) file for details.
 
 ---
 
