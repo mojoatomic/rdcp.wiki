@@ -38,29 +38,32 @@ git checkout -b docs/demo-setup
 
 See also: [Known Issues & Status](Known-Issues-and-Status)
 
-## Two-terminal startup sequence
+## Fresh clone + two-terminal startup
 
-Terminal A — start the RDCP demo server (port 3000):
+From an empty directory:
 ```bash path=null start=null
-npm install
+git clone https://github.com/mojoatomic/rdcp
+cd rdcp
+npm ci
 npm run build
-npm run dev --prefix packages/rdcp-demo-app
-# Logs: packages/rdcp-demo-app/rdcp-demo-app-server.log (if present)
 ```
 
-Terminal B — start the Admin App (port 3100):
+Terminal A — RDCP demo server (port 3000):
 ```bash path=null start=null
-# One-time: ensure React SSR runtime is available at repo root
-npm install react@18.2.0 react-dom@18.2.0 --no-save
+npm run dev --prefix packages/rdcp-demo-app
+```
 
-# Build admin packages
-npm run build --prefix packages/rdcp-admin-ui
-npm run build --prefix packages/rdcp-admin-ui-react
-npm run build --prefix packages/rdcp-admin-app
-
-# Start Admin App
+Terminal B — Admin App (port 3100):
+```bash path=null start=null
 npm run start --prefix packages/rdcp-admin-app
 ```
+
+Notes
+- No manual per-package installs are required. Workspaces plus the unified build handle all packages (including admin and the OpenTelemetry plugin).
+- If npm is older and does not install workspace deps automatically, run:
+  ```bash
+  npm install --prefix packages/rdcp-demo-app
+  ```
 
 ## Access URLs
 - RDCP Protocol index: http://localhost:3000/.well-known/rdcp
