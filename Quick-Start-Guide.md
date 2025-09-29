@@ -24,18 +24,6 @@ export RDCP_API_KEY='dev-key-change-in-production-min-32-chars'
 - RDCP Demo Server: 3000
 - Admin App (SSR UI + JSON): 3100
 
-## Git backup (optional but recommended)
-
-Before making changes, create a quick backup branch and stash any uncommitted work:
-```bash path=null start=null
-# From repo root
-git status
-# Stash untracked + tracked changes (if any)
-git stash -u
-# Create a working branch for docs/demo changes
-git checkout -b docs/demo-setup
-```
-
 See also: [Known Issues & Status](Known-Issues-and-Status)
 
 ## Fresh clone + two-terminal startup
