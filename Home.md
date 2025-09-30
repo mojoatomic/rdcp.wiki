@@ -42,7 +42,6 @@ See also: [[rdcp-technical-analysis#universal-service-discovery-environment-wide
 [[Universal Service Discovery|rdcp-technical-analysis#rdcp-technical-analysis#Universal Service Discovery (environment-wide inventory)
 ]]
 
-[[rdcp-technical-analysis#universal-service-discovery-environment-wide-inventory|Universal Service Discovery]]
 
 
 ### Core Use Cases
