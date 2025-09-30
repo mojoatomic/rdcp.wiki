@@ -35,8 +35,8 @@
 - [RDCP Demo App](examples/RDCP-Demo-App.md)
 
 ### 📋 Protocol Reference
-- [Protocol Specification](RDCP-Protocol-Specification.md)
-- [Implementation Guide](RDCP-Implementation-Guide.md)
+- [Protocol Specification](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-protocol-specification.md)
+- [Implementation Guide](https://github.com/mojoatomic/rdcp/blob/main/docs/RDCP-Implementation-Guide.md)
 - [RDCP Primitive Types](RDCP-Primitive-Types.md)
 - [Client SDK](AI-Agent-Quick-Reference.md)
 
