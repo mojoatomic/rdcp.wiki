@@ -39,8 +39,7 @@ RDCP → Operational control standard
 RDCP aims to serve as a general-purpose operational control primitive that complements monitoring and configuration systems. It fills a practical gap between observing systems and safely changing their behavior at runtime.
 
 See also: [[rdcp-technical-analysis#universal-service-discovery-environment-wide-inventory|Universal Service Discovery]] — how services advertise capabilities for environment-wide inventory and tooling.
-
-[Universal Service Discovery](rdcp-technical-analysis#universal-service-discovery-environment-wide-inventory](https://github.com/mojoatomic/rdcp/wiki/Universal-Service-Discovery) )
+[[rdcp-technical-analysis#universal-service-discovery|Universal Service Discovery]]
 
 ### Core Use Cases
 
