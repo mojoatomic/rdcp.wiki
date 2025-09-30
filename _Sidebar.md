@@ -36,7 +36,7 @@
 
 ### 📋 Protocol Reference
 - [Protocol Specification](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-protocol-specification.md)
-- [Implementation Guide](https://github.com/mojoatomic/rdcp/blob/main/docs/RDCP-Implementation-Guide.md)
+- [Implementation Guide](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-implementation-guide.md)
 - [RDCP Primitive Types](RDCP-Primitive-Types.md)
 - [Client SDK](AI-Agent-Quick-Reference.md)
 
