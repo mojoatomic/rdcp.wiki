@@ -40,7 +40,7 @@ RDCP aims to serve as a general-purpose operational control primitive that compl
 
 See also: [[rdcp-technical-analysis#universal-service-discovery-environment-wide-inventory|Universal Service Discovery]] — how services advertise capabilities for environment-wide inventory and tooling.
 
-[Universal Service Discovery](r[dcp-technical-analysis#universal-service-discovery-environment-wide-inventory](https://github.com/mojoatomic/rdcp/wiki/Universal-Service-Discovery) )
+[Universal Service Discovery](rdcp-technical-analysis#universal-service-discovery-environment-wide-inventory](https://github.com/mojoatomic/rdcp/wiki/Universal-Service-Discovery) )
 
 ### Core Use Cases
 
