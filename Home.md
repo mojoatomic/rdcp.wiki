@@ -228,8 +228,8 @@ Status: **Level 2: Standard** (RDCP v1.0)
 - ℹ️ Demo app includes examples for rate limiting and audit trail
 
 Last updated: 2025-09-20  
-See [Protocol Compliance Report](https://github.com/mojoatomic/rdcp/blob/main/PROTOCOL-COMPLIANCE-REPORT.md) for detailed analysis.
-[[PROTOCOL-COMPLIANCE-REPORT|Protocol Compliance Report]]
+See [[PROTOCOL-COMPLIANCE-REPORT|Protocol Compliance Report]] for detailed analysis.
+
 
 ## Requirements
 
