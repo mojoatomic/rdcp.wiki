@@ -3,7 +3,7 @@
 ### 🚀 Getting Started
 - [Home](https://github.com/mojoatomic/rdcp/wiki)
 - [AI Agent Quick Reference](https://github.com/mojoatomic/rdcp/wiki/AI-Agent-Quick-Reference)
-- [RDCP Demo App (In-Memory Jaeger)](examples/RDCP-Demo-App.md)
+- [RDCP Demo App (In-Memory Jaeger)](examples/RDCP-Demo-App)
 - [Installation](https://github.com/mojoatomic/rdcp/wiki/Installation)
 - [Basic Usage](https://github.com/mojoatomic/rdcp/wiki/Basic-Usage)
 
@@ -35,10 +35,10 @@
 - [RDCP Demo App](examples/RDCP-Demo-App.md)
 
 ### 📋 Protocol Reference
-- [Protocol Specification](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-protocol-specification.md)
-- [Implementation Guide](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-implementation-guide.md)
-- [RDCP Primitive Types](RDCP-Primitive-Types.md)
-- [Client SDK](AI-Agent-Quick-Reference.md)
+- [Protocol Specification](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-protocol-specification)
+- [Implementation Guide](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-implementation-guide)
+- [RDCP Primitive Types](https://github.com/mojoatomic/rdcp/wiki/RDCP-Primitive-Types)
+- [Client SDK](https://github.com/mojoatomic/rdcp/wiki/AI-Agent-Quick-Reference)
 
 ### 🔍 Troubleshooting
 - [Common Issues](Basic-Usage#debug-categories)
