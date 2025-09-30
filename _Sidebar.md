@@ -12,17 +12,17 @@
 - [Security Levels](Authentication-Setup#security-levels)
 
 ### 🔧 Advanced Usage
-- [Technical Analysis](rdcp-technical-analysis.md)
-- [Migration Guide](Migration-Guide.md)
+- [Technical Analysis](https://github.com/mojoatomic/rdcp/wiki/rdcp-technical-analysis)
+- [Migration Guide](https://github.com/mojoatomic/rdcp/wiki/Migration-Guide)
 - [Multi-Tenancy](Authentication-Setup#multi-tenancy-support)
 - [Performance Metrics](Basic-Usage#performance-considerations)
 
 ### 📦 Development
-- [Implementation Status](Implementation-Status.md)
-- [JavaScript vs TypeScript Boundaries](JavaScript-vs-TypeScript-Boundaries.md)
-- [Publishing Setup](Publishing-Setup.md)
+- [Implementation Status](https://github.com/mojoatomic/rdcp/wiki/Implementation-Status)
+- [JavaScript vs TypeScript Boundaries](https://github.com/mojoatomic/rdcp/wiki/JavaScript-vs-TypeScript-Boundaries)
+- [Publishing Setup](https://github.com/mojoatomic/rdcp/wiki/Publishing-Setup)
 - [Contributing](Home#how-to-contribute-to-the-docs)
-- [API Reference](API-Reference.md)
+- [API Reference](https://github.com/mojoatomic/rdcp/wiki/API-Reference)
 
 ### 🛠️ Framework Support
 - [Express.js](Basic-Usage#express-js)
