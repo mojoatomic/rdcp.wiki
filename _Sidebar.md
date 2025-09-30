@@ -3,7 +3,7 @@
 ### 🚀 Getting Started
 - [Home](https://github.com/mojoatomic/rdcp/wiki)
 - [AI Agent Quick Reference](AI-Agent-Quick-Reference)
-- [RDCP Demo App (In-Memory Jaeger)](examples/RDCP-Demo-App)
+- [RDCP Demo App (In-Memory Jaeger)](examples/RDCP-Demo-App.md)
 - [Installation](Installation)
 - [Basic Usage](Basic-Usage)
 
