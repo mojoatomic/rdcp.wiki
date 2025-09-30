@@ -644,4 +644,4 @@ Expected: Same functionality with enhanced response format and audit trail.
 - **[Authentication Setup](Authentication-Setup)** - Configure security levels
 - **[Basic Usage](Basic-Usage)** - Framework integration examples
 - **[Client SDK](AI-Agent-Quick-Reference)** - Update client applications
-- **[API Reference](../docs/rdcp-implementation-guide.md)** - Complete endpoint documentation
+- **[API Reference](RDCP-Implementation-Guide.md)** - Complete endpoint documentation

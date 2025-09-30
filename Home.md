@@ -6,7 +6,7 @@
 [![npm: @rdcp.dev/client](https://img.shields.io/npm/v/%40rdcp.dev/client?label=%40rdcp.dev%2Fclient)](https://www.npmjs.com/package/@rdcp.dev/client)
 [![npm: @rdcp.dev/server](https://img.shields.io/npm/v/%40rdcp.dev/server?label=%40rdcp.dev%2Fserver)](https://www.npmjs.com/package/@rdcp.dev/server)
 [![CI](https://img.shields.io/badge/CI-GitHub%20Actions-inactive)](../TESTING-SUMMARY.md)
-[![Protocol Compliance](https://img.shields.io/badge/RDCP-v1.0%20Compliant-green)](https://github.com/mojoatomic/rdcp/blob/main/PROTOCOL-COMPLIANCE-REPORT.md)
+[![Protocol Compliance](https://img.shields.io/badge/RDCP-v1.0%20Compliant-green)](PROTOCOL-COMPLIANCE-REPORT)
 
 > New: Read the in-depth RDCP Technical Analysis and Architecture Overview [[rdcp-technical-analysis]]
 
@@ -185,16 +185,16 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 
 ### Migration & Advanced
 - **[Migration Guide](Migration-Guide.md)** - Migrate from manual RDCP implementation to SDK
-- **[Client SDK](AI-Agent-Quick-Reference.md)** - Use the client SDK to consume RDCP endpoints
-- **[Protocol Compliance](../PROTOCOL-COMPLIANCE-REPORT.md)** - RDCP v1.0 protocol compliance details
+- **[Client SDK](API-Reference.md)** - Use the client SDK to consume RDCP endpoints
+- **[Protocol Compliance](PROTOCOL-COMPLIANCE-REPORT)** - RDCP v1.0 protocol compliance details
 
 ### API Reference
-- **[API Documentation](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-implementation-guide.md)** - Complete API reference and endpoint specifications
+- **[API Documentation](RDCP-Implementation-Guide.md)** - Complete API reference and endpoint specifications
 - **[Error Handling](Authentication-Setup.md#error-responses)** - Standard error codes and response formats
 
 ### Protocol Reference (Advanced)
-- Primary spec: [rdcp-protocol-specification.md](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-protocol-specification.md)
-- Implementation guide: [rdcp-implementation-guide.md](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-implementation-guide.md)
+- Primary spec: [[RDCP-Protocol-Specification]]
+- Implementation guide: [[RDCP-Implementation-Guide]]
 
 Notes:
 - These are authoritative but dense. Most users should start with the Quick Reference and Demo App pages above.

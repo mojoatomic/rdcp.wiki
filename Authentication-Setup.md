@@ -549,4 +549,4 @@ curl -H "X-API-Key: short" \
 - **[Multi-Tenancy](Authentication-Setup#multi-tenancy-support)** - Advanced tenant isolation and context management
 - **[Client SDK](AI-Agent-Quick-Reference)** - Use the client SDK with authentication
 - **[Express Integration](Basic-Usage#express-js)** - Framework-specific authentication setup
-- **[API Reference](../docs/rdcp-implementation-guide.md)** - Complete endpoint and authentication documentation
+- **[API Reference](RDCP-Implementation-Guide.md)** - Complete endpoint and authentication documentation
