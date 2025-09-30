@@ -144,7 +144,6 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 - [Implementation Status](Implementation-Status.md) — current state, demos, and observability
 - [Proof of Capabilities (Test Evidence & Demo Commands)](Proof-of-Capabilities.md)
   - One-liner: `npm run demo:proof` (start demo app first: `npm run dev --prefix packages/rdcp-demo-app`)
-- [[rdcp-technical-analysis#universal-service-discovery-environment-wide-inventory|Universal Service Discovery]] (in-depth)
 
 ## Getting Started
 
