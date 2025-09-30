@@ -148,10 +148,10 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 ## Getting Started
 
 - [[Client SDK Demo|Client-SDK-Demo]]
-- **[Installation](Installation.md)** - Install and setup the RDCP SDK
-- **[Basic Usage](Basic-Usage.md)** - Quick integration examples for all supported frameworks
-- **[Rate Limiting](Rate-Limiting.md)** - Configuration, standard headers, and structured error details
-- **[Monitoring & Metrics](Monitoring.md)** - /status measured metrics and optional Prometheus /metrics
+- **[Installation](Installation)** - Install and setup the RDCP SDK
+- **[Basic Usage](Basic-Usage)** - Quick integration examples for all supported frameworks
+- **[Rate Limiting](Rate-Limiting)** - Configuration, standard headers, and structured error details
+- **[Monitoring & Metrics](Monitoring)** - /status measured metrics and optional Prometheus /metrics
 
 ### Framework Integration
 - **[Express.js Integration](Basic-Usage#express-js)** - Complete Express.js middleware setup
@@ -160,7 +160,7 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 - **[Next.js Integration](Basic-Usage#next-js)** - Next.js App Router implementation
 
 ### OpenTelemetry Integration
-- [Trace Propagation Demo](examples/Trace-Propagation-Demo.md) — upstream → rdcp-demo-app with cross-service tracing
+- [Trace Propagation Demo](examples/Trace-Propagation-Demo) — upstream → rdcp-demo-app with cross-service tracing
 - **[OpenTelemetry Overview](examples/opentelemetry/Overview.md)** - Enterprise-grade trace correlation with RDCP debug logs
 - **[Framework Examples](examples/opentelemetry/Framework-Examples.md)** - Production-ready integrations for Express, Next.js, Fastify, Koa
 - **[Migration Guides](examples/opentelemetry/Migration-Guides.md)** - Step-by-step migration from existing logging to RDCP + OpenTelemetry
