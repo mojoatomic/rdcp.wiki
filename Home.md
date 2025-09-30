@@ -220,7 +220,7 @@ Notes:
 Status: **Level 2: Standard** (RDCP v1.0)
 
 - ✅ All required endpoints implemented with correct response formats
-- ✅ All 3 authentication security levels supported
+- ✅ 3 authentication security levels supported
 - ✅ Multi-tenancy with standard header support
 - ✅ Protocol-compliant error handling
 - ✅ Client & Server SDKs; Temporary controls (TTL) promoted to core (server + adapters + client)
@@ -229,6 +229,7 @@ Status: **Level 2: Standard** (RDCP v1.0)
 
 Last updated: 2025-09-20  
 See [Protocol Compliance Report](https://github.com/mojoatomic/rdcp/blob/main/PROTOCOL-COMPLIANCE-REPORT.md) for detailed analysis.
+[[PROTOCOL-COMPLIANCE-REPORT|Protocol Compliance Report]]
 
 ## Requirements
 
