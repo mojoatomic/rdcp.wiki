@@ -5,7 +5,7 @@
 [![npm: @rdcp.dev/core](https://img.shields.io/npm/v/%40rdcp.dev/core?label=%40rdcp.dev%2Fcore)](https://www.npmjs.com/package/@rdcp.dev/core)
 [![npm: @rdcp.dev/client](https://img.shields.io/npm/v/%40rdcp.dev/client?label=%40rdcp.dev%2Fclient)](https://www.npmjs.com/package/@rdcp.dev/client)
 [![npm: @rdcp.dev/server](https://img.shields.io/npm/v/%40rdcp.dev/server?label=%40rdcp.dev%2Fserver)](https://www.npmjs.com/package/@rdcp.dev/server)
-[![CI](https://img.shields.io/badge/CI-GitHub%20Actions-inactive)](../TESTING-SUMMARY.md)
+[![CI](https://img.shields.io/badge/CI-GitHub%20Actions-active)](TESTING-SUMMARY.md)
 [![Protocol Compliance](https://img.shields.io/badge/RDCP-v1.0%20Compliant-green)](PROTOCOL-COMPLIANCE-REPORT)
 
 > New: Read the in-depth RDCP Technical Analysis and Architecture Overview [[rdcp-technical-analysis]]
@@ -200,7 +200,7 @@ Notes:
 - These are authoritative but dense. Most users should start with the Quick Reference and Demo App pages above.
 
 ### Development
-- **[Testing](https://github.com/mojoatomic/rdcp/blob/main/TESTING-SUMMARY.md)** - Run and develop tests for the SDK
+- **[Testing](TESTING-SUMMARY.md)** - Run and develop tests for the SDK
 - **[Contributing](Home#how-to-contribute-to-the-docs)** - Development setup and contribution guidelines
 - **[Release & Tagging Policy](Release-Policy.md)** - SemVer rules, tagging, release notes, retagging criteria, checklist
 - **[AI Development Guidelines](AI-Development-Guidelines.md)** - How WARP.md and warp-generic.md guide AI and human development
@@ -256,5 +256,5 @@ Apache License 2.0 — see [LICENSE](https://github.com/mojoatomic/rdcp/blob/mai
 - Integrate: [Installation](Installation.md) → [Basic Usage](Basic-Usage.md)
 - Explore: [Trace Propagation Demo](examples/Trace-Propagation-Demo.md)
 - Deep dive: Protocol references in docs/ (advanced)
-  - [Protocol specification](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-protocol-specification.md)
-  - [Implementation guide](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-implementation-guide.md)
+  - [[RDCP-Protocol-Specification]]
+  - [[RDCP-Implementation-Guide]]

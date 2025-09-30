@@ -284,4 +284,4 @@ export RDCP_AUTH_LEVEL="basic"  # or "standard", "enterprise"
 **Related Documentation:**
 - [RDCP Demo App](./RDCP-Demo-App.md) - Main demo app documentation
 - [OpenTelemetry Overview](./opentelemetry/Overview.md) - OpenTelemetry integration guide
-- [Authentication Setup](../Authentication-Setup.md) - RDCP authentication configuration
+- [[Authentication-Setup]] - RDCP authentication configuration

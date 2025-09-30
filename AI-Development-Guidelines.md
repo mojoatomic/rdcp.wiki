@@ -7,8 +7,8 @@ Files
 - warp-generic.md — Universal development standards and best practices
 
 Links
-- WARP.md (project root): https://github.com/mojoatomic/rdcp/blob/main/WARP.md
-- warp-generic.md (project root): https://github.com/mojoatomic/rdcp/blob/main/warp-generic.md
+- [[WARP]]
+- [[warp-generic]]
 
 Why these files exist
 Modern development increasingly involves AI assistance for code generation, refactoring, and troubleshooting. These guidelines establish sane defaults and prevent common pitfalls that occur when AI tools lack project context.

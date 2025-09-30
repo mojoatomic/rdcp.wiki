@@ -174,7 +174,7 @@ Standard RDCP error codes (selected):
 - Validation/Protocol: `RDCP_VALIDATION_ERROR`, `RDCP_INVALID_ACTION`, `RDCP_INVALID_CATEGORY`, `RDCP_CATEGORY_NOT_FOUND`, `RDCP_MISSING_PARAMETER`, `RDCP_INVALID_PROTOCOL`, `RDCP_NOT_FOUND`, `RDCP_REQUEST_ID_INVALID`, `RDCP_UNSUPPORTED_VERSION`, `RDCP_MALFORMED_REQUEST`
 - Server/Availability: `RDCP_SERVER_ERROR`, `RDCP_INTERNAL_ERROR`, `RDCP_UNAVAILABLE`, `RDCP_TIMEOUT`, `RDCP_CONFIGURATION_ERROR`, `RDCP_STORAGE_ERROR`, `RDCP_AUDIT_WRITE_FAILED`, `RDCP_RATE_LIMIT_MISCONFIGURED`
 
-See also: Protocol Error Codes (generated): https://github.com/mojoatomic/rdcp/blob/main/docs/error-codes.md
+See also: [[Protocol-Error-Codes]] (generated)
 
 
 ### CategoryList
@@ -324,9 +324,9 @@ Note: If the repository’s `docs/schemas/defs.json` still allows optional milli
 
 ## References
 
-- Protocol Specification (repo): https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-protocol-specification.md
-- Protocol Schemas (repo): https://github.com/mojoatomic/rdcp/blob/main/docs/protocol-schemas.md
-- Error Codes (generated doc): https://github.com/mojoatomic/rdcp/blob/main/docs/error-codes.md
+- Protocol Specification (wiki): [[RDCP-Protocol-Specification]]
+- Protocol Schemas (wiki): [[Protocol-Schemas]]
+- Error Codes (generated; wiki): [[Protocol-Error-Codes]]
 - Core Package: https://www.npmjs.com/package/@rdcp.dev/core
 - RFC 3339 (Timestamps): https://www.rfc-editor.org/rfc/rfc3339
 - RFC 8259 (JSON): https://www.rfc-editor.org/rfc/rfc8259
