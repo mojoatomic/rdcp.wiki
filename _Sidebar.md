@@ -22,7 +22,7 @@
 - [JavaScript vs TypeScript Boundaries](JavaScript-vs-TypeScript-Boundaries.md)
 - [Publishing Setup](Publishing-Setup.md)
 - [Contributing](Home#how-to-contribute-to-the-docs)
-- [API Reference](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-implementation-guide.md)
+- [API Reference](API-Reference.md)
 
 ### 🛠️ Framework Support
 - [Express.js](Basic-Usage#express-js)
@@ -35,10 +35,10 @@
 - [RDCP Demo App](examples/RDCP-Demo-App.md)
 
 ### 📋 Protocol Reference
-- [Protocol Specification (docs)](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-protocol-specification.md)
-- [Implementation Guide (docs)](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-implementation-guide.md)
+- [Protocol Specification](RDCP-Protocol-Specification.md)
+- [Implementation Guide](RDCP-Implementation-Guide.md)
 - [RDCP Primitive Types](RDCP-Primitive-Types.md)
-- [Client SDK](AI-Agent-Quick-Reference)
+- [Client SDK](AI-Agent-Quick-Reference.md)
 
 ### 🔍 Troubleshooting
 - [Common Issues](Basic-Usage#debug-categories)
