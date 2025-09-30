@@ -39,6 +39,8 @@
 - [Protocol Specification](RDCP-Protocol-Specification.md)
 - [Implementation Guide](RDCP-Implementation-Guide.md)
 - [RDCP Primitive Types](RDCP-Primitive-Types.md)
+- [Protocol Schemas](Protocol-Schemas.md)
+- [Protocol Error Codes](Protocol-Error-Codes.md)
 - [Client SDK](API-Reference.md)
 
 
