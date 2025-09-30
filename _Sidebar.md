@@ -31,9 +31,9 @@
 - [Next.js](Basic-Usage#next-js)
 
 ### 📚 Examples
-- [Trace Propagation Demo](examples/Trace-Propagation-Demo.md)
-- [RDCP Demo App](examples/RDCP-Demo-App.md)
-- [[[Trace-Propagation-Demo|Trace Propagation Demo]]
+- [[Trace-Propagation-Demo|Trace Propagation Demo]]
+- [[RDCP-Demo-App|RDCP Demo App]]
+
 
 ### 📋 Protocol Reference
 - [Protocol Specification](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-protocol-specification.md)
