@@ -2,13 +2,13 @@
 
 ### 🚀 Getting Started
 - [Home](https://github.com/mojoatomic/rdcp/wiki)
-- [AI Agent Quick Reference](AI-Agent-Quick-Reference.md)
+- [AI Agent Quick Reference](https://github.com/mojoatomic/rdcp/wiki/AI-Agent-Quick-Reference)
 - [RDCP Demo App (In-Memory Jaeger)](examples/RDCP-Demo-App.md)
-- [Installation](Installation.md)
-- [Basic Usage](Basic-Usage.md)
+- [Installation](https://github.com/mojoatomic/rdcp/wiki/Installation)
+- [Basic Usage](https://github.com/mojoatomic/rdcp/wiki/Basic-Usage)
 
 ### 🔐 Security & Auth
-- [Authentication Setup](Authentication-Setup.md)
+- [Authentication Setup](https://github.com/mojoatomic/rdcp/wiki/Authentication-Setup)
 - [Security Levels](Authentication-Setup#security-levels)
 
 ### 🔧 Advanced Usage
