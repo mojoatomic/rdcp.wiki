@@ -1,8 +1,8 @@
 ## RDCP SDK Documentation
 
 ### 🚀 Getting Started
-- [Home](Home.md)
-- [AI Agent Quick Reference](AI-Agent-Quick-Reference.md)
+- [Home](https://github.com/mojoatomic/rdcp/wiki)
+- [AI Agent Quick Reference](https://github.com/mojoatomic/rdcp/AI-Agent-Quick-Reference.md)
 - [RDCP Demo App (In-Memory Jaeger)](examples/RDCP-Demo-App.md)
 - [Installation](Installation.md)
 - [Basic Usage](Basic-Usage.md)
