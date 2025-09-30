@@ -161,6 +161,7 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 
 ### OpenTelemetry Integration
 - [Trace Propagation Demo](examples/Trace-Propagation-Demo) — upstream → rdcp-demo-app with cross-service tracing
+- [[Trace-Propagation-Demo]]
 - **[OpenTelemetry Overview](examples/opentelemetry/Overview.md)** - Enterprise-grade trace correlation with RDCP debug logs
 - **[Framework Examples](examples/opentelemetry/Framework-Examples.md)** - Production-ready integrations for Express, Next.js, Fastify, Koa
 - **[Migration Guides](examples/opentelemetry/Migration-Guides.md)** - Step-by-step migration from existing logging to RDCP + OpenTelemetry
