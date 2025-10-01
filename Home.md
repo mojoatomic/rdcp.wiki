@@ -251,7 +251,7 @@ Apache License 2.0 — see [LICENSE](https://github.com/mojoatomic/rdcp/blob/mai
 ## Next steps
 
 - Read: [[AI-Agent-Quick-Reference|AI Agent Quick Reference]]
-- Try: [[RDCP-Demo-App|RDCP Demo App (In-Memory Jaeger)]]
+- Try: [[RDCP Demo App (In-Memory Jaeger)|RDCP-Demo-App]]
 - Integrate: [[Installation|Installation]] → [[Basic-Usage|Basic Usage]]
 - Explore: [[Trace-Propagation-Demo|Trace Propagation Demo]]
 - Deep dive: Protocol references in docs/ (advanced)
