@@ -175,8 +175,7 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 - **[Enterprise Deployment Patterns](enterprise/Enterprise-Deployment-Patterns)** - Kubernetes, service mesh, and collector architectures
 
 ### Authentication & Security
-- **[[Authentication-Setup|Authentication Setup]]** - All 3 security levels: Basic, Standard, Enterprise
-- **[[Authentication-Setup#multi-tenancy-support|Multi-Tenancy]]** - Tenant isolation and context management
+- **[[Authentication-Setup|Authentication Setup]]** - 3 security levels: Basic, Standard, Enterprise
 - **[Multi-Tenancy](Authentication-Setup#multi-tenancy-support)** - Tenant isolation and context management
 - **[[Error-Responses|Error Responses]]** - Standardized error schema, codes, and assertions
 - **[[Testing-Helpers|Testing Helpers]]** - JWT scopes, mTLS simulation, hybrid and tenant patterns
