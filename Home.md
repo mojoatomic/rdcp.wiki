@@ -177,10 +177,10 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 ### Authentication & Security
 - **[[Authentication-Setup|Authentication Setup]]** - All 3 security levels: Basic, Standard, Enterprise
 - **[[Authentication-Setup#multi-tenancy-support|Multi-Tenancy]]** - Tenant isolation and context management
+- **[Multi-Tenancy](Authentication-Setup#multi-tenancy-support)** - Tenant isolation and context management
 - **[[Error-Responses|Error Responses]]** - Standardized error schema, codes, and assertions
 - **[[Testing-Helpers|Testing Helpers]]** - JWT scopes, mTLS simulation, hybrid and tenant patterns
 - **[[JWKS|JWKS (Public Keys for JWT)]]** - Enable JWKS, security notes, and HS256 → RS256 migration
-- **[[Logging|Logging (Hybrid Fallback)]]** - Debug-by-default with env-gated warnings
 - **[[Logging|Logging (Hybrid Fallback)]]** - Debug-by-default with env-gated warnings
 
 ### Migration & Advanced
