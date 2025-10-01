@@ -41,7 +41,7 @@
 - [[RDCP-Primitive-Types|RDCP Primitive Types]]
 - [[Protocol-Schemas|Protocol Schemas]]
 - [[Protocol-Error-Codes|Protocol Error Codes]]
-- [[API-Reference|Client SDK]]
+- [[API-Reference|API-Reference]]
 
 ### 🔍 Troubleshooting
 - [Common Issues](Basic-Usage#debug-categories)
