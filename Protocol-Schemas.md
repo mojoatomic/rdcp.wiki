@@ -2,6 +2,8 @@
 
 As of PR #42, protocol-level Zod schemas are centralized in `@rdcp.dev/core`. The server package re-exports these schemas for backward compatibility, but new code should import from core.
 
+> See also: [[Core-Package-Boundaries|Core Package Boundaries]] — architectural responsibilities and import rules for core/server/client.
+
 ## Exports
 
 Schemas:
