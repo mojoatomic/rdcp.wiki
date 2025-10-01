@@ -12,7 +12,7 @@
 - [Security Levels](Authentication-Setup#security-levels)
 
 ### 🔧 Advanced Usage
-- [[rdcp-technical-analysis|Technical Analysis]]
+- [[Technical Analysis|[rdcp-technical-analysis]]
 - [[Migration-Guide|Migration Guide]]
 - [Multi-Tenancy](Authentication-Setup#multi-tenancy-support)
 - [Performance Metrics](Basic-Usage#performance-considerations)
