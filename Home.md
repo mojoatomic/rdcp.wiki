@@ -154,13 +154,9 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 - **[[Monitoring|Monitoring & Metrics]]** - /status measured metrics and optional Prometheus /metrics
 
 ### Framework Integration
-- **[[Basic-Usage#express-js|Express.js Integration]]** - Complete Express.js middleware setup
-- **[[Basic-Usage#fastify|Fastify Integration]]** - Fastify plugin and middleware patterns  
-- **[[Basic-Usage#koa|Koa Integration]]** - Koa middleware integration
-- **[[Basic-Usage#next-js|Next.js Integration]]** - Next.js App Router implementation
 - **[Express.js Integration](/mojoatomic/rdcp/wiki/Basic-Usage#expressjs)** - Complete Express.js middleware setup
 - **[Fastify Integration](/mojoatomic/rdcp/wiki/Basic-Usage#fastify)** - Fastify plugin and middleware patterns  
-- **[Koa Integration](/mojoatomic/rdcp/wiki/Basic-Usage#koa)** - Koa middleware integration** - Koa middleware integration
+- **[Koa Integration](/mojoatomic/rdcp/wiki/Basic-Usage#koa)** - Koa middleware integration
 - **[Next.js Integration](/mojoatomic/rdcp/wiki/Basic-Usage#nextjs-app-router)** - Next.js App Router implementation
 
 ### OpenTelemetry Integration
