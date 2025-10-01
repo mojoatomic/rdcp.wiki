@@ -179,8 +179,8 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 - **[Multi-Tenancy](Authentication-Setup#multi-tenancy-support)** - Tenant isolation and context management
 - **[[Error-Responses|Error Responses]]** - Standardized error schema, codes, and assertions
 - **[[Testing-Helpers|Testing Helpers]]** - JWT scopes, mTLS simulation, hybrid and tenant patterns
-- **[[JWKS|JWKS (Public Keys for JWT)]]** - Enable JWKS, security notes, and HS256 → RS256 migration
-- **[[Logging|Logging (Hybrid Fallback)]]** - Debug-by-default with env-gated warnings
+- **[[JWKS|JWKS]]** - Enable JWKS, security notes, and HS256 → RS256 migration
+- **[[Logging|Logging]]** - Debug-by-default with env-gated warnings
 
 ### Migration & Advanced
 - **[[Migration-Guide|Migration Guide]]** - Migrate from manual RDCP implementation to SDK
