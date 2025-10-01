@@ -2,6 +2,8 @@
 
 This page documents the public module surface at a glance. It complements the guides without requiring generated typed docs.
 
+> See also: [[Core-Package-Boundaries|Core Package Boundaries]] — which package exports what, and the rules for importing core/server/client.
+
 How to import
 - Node/CommonJS
   ```js path=null start=null

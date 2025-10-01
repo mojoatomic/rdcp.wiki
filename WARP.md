@@ -14,6 +14,8 @@ Key highlights:
 
 For the complete content, see the canonical source above.
 
+> See also: [[Core-Package-Boundaries|Core Package Boundaries]] — enforce architectural boundaries while following WARP rules.
+
 ## GitHub Wiki Links
 
 **Critical:** GitHub Wiki `[[...]]` syntax does NOT support subdirectory paths.
