@@ -162,19 +162,12 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 ### OpenTelemetry Integration
 - [[Trace-Propagation-Demo|Trace Propagation Demo]] — upstream → rdcp-demo-app with cross-service tracing
 - **[[OpenTelemetry-Overview|OpenTelemetry Overview]]** - Enterprise-grade trace correlation with RDCP debug logs
-- **[[OpenTelemetry-Framework-Examples|Framework Examples]]** - Production-ready integrations for Express, Next.js, Fastify, Koa
-- **[[OpenTelemetry-Migration-Guides|Migration Guides]]** - Step-by-step migration from existing logging to RDCP + OpenTelemetry
-- **[[OpenTelemetry-Backend-Configurations|Backend Configurations]]** - Working examples for Jaeger, DataDog, New Relic, and more
-- **[[OpenTelemetry-DataDog-Quickstart|DataDog Quickstart]]** - 10-minute path to Datadog APM + RDCP correlation
-- **[[OpenTelemetry-NewRelic-Quickstart|New Relic Quickstart]]** - 10-minute path to New Relic + RDCP correlation
-- **[[OpenTelemetry-Performance-Analysis|Performance Analysis]]** - Benchmarks, overhead measurement, and production tuning
-
-- [[Framework Examples|OpenTelemetry-Framework-Examples]]** - Production-ready integrations for Express, Next.js, Fastify, Koa
-- [[Migration Guides|OpenTelemetry-Migration-Guides]]** - Step-by-step migration from existing logging to RDCP + OpenTelemetry
-- [[Backend Configurations|OpenTelemetry-Backend-Configurations]]** - Working examples for Jaeger, DataDog, New Relic, and more
-- [[DataDog Quickstart|OpenTelemetry-DataDog-Quickstart]]** - 10-minute path to Datadog APM + RDCP correlation
-- [[New Relic Quickstart|OpenTelemetry-NewRelic-Quickstart]]** - 10-minute path to New Relic + RDCP correlation
-- [[Performance Analysis|OpenTelemetry-Performance-Analysis]]** - Benchmarks, overhead measurement, and production tuning
+- **[[Framework Examples|OpenTelemetry-Framework-Examples]]** - Production-ready integrations for Express, Next.js, Fastify, Koa
+- **[[Migration Guides|OpenTelemetry-Migration-Guides]]** - Step-by-step migration from existing logging to RDCP + OpenTelemetry
+- **[[Backend Configurations|OpenTelemetry-Backend-Configurations]]** - Working examples for Jaeger, DataDog, New Relic, and more
+- **[[DataDog Quickstart|OpenTelemetry-DataDog-Quickstart]]** - 10-minute path to Datadog APM + RDCP correlation
+- **[[New Relic Quickstart|OpenTelemetry-NewRelic-Quickstart]]** - 10-minute path to New Relic + RDCP correlation
+- **[[Performance Analysis|OpenTelemetry-Performance-Analysis]]** - Benchmarks, overhead measurement, and production tuning
 
 - [[Security and Compliance|Enterprise-Security-and-Compliance]]
 - [[Operational Production Guide|Enterprise-Operational-Production-Guide]]
