@@ -158,10 +158,11 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 - **[[Basic-Usage#fastify|Fastify Integration]]** - Fastify plugin and middleware patterns  
 - **[[Basic-Usage#koa|Koa Integration]]** - Koa middleware integration
 - **[[Basic-Usage#next-js|Next.js Integration]]** - Next.js App Router implementation
-- [[Basic-Usage|Express.js Integration]]
-- [[Basic-Usage|Fastify Integration]]  
-- [[Basic-Usage|Koa Integration]]
-- [[Basic-Usage|Next.js Integration]]
+[Express.js Integration](#expressjs)
+[Fastify Integration](#fastify)
+[Koa Integration](#koa)
+[Next.js Integration](#nextjs)
+
 
 ### OpenTelemetry Integration
 - [Trace Propagation Demo](examples/Trace-Propagation-Demo) — upstream → rdcp-demo-app with cross-service tracing
