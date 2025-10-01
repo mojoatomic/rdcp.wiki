@@ -184,8 +184,8 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 
 ### Migration & Advanced
 - **[[Migration-Guide|Migration Guide]]** - Migrate from manual RDCP implementation to SDK
-- **[[API-Reference|Client SDK]]** - Use the client SDK to consume RDCP endpoints
-- **[[PROTOCOL-COMPLIANCE-REPORT|Protocol Compliance]]** - RDCP v1.0 protocol compliance details
+- **[[API-Reference|API-Reference]]** - Use the client SDK to consume RDCP endpoints
+- **[[PROTOCOL-COMPLIANCE-REPORT|PROTOCOL-COMPLIANCE-REPORT]]** - RDCP v1.0 protocol compliance details
 
 ### API Reference
 - **[API Documentation](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-implementation-guide.md)** - Complete API reference and endpoint specifications
