@@ -13,3 +13,31 @@ Key highlights:
 - Minimal viable fixes and anti-overengineering guidance
 
 For the complete content, see the canonical source above.
+
+## GitHub Wiki Links
+
+**Critical:** GitHub Wiki `[[...]]` syntax does NOT support subdirectory paths.
+
+**Correct format:**
+```markdown
+[[Page-Name|Display Text]]
+[[RDCP-Demo-App|RDCP Demo App]]
+[[Trace-Propagation-Demo|Trace Propagation Demo]]
+```
+
+WRONG – will not work:
+```markdown
+[[examples/RDCP-Demo-App]]
+[[examples/Trace-Propagation-Demo]]
+```
+
+Why: GitHub Wiki flattens all pages regardless of git repo folder structure. All pages are accessible by filename only.
+
+Standard Markdown links: Use only for repo docs or external URLs:
+```markdown
+[Protocol Spec](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-protocol-specification.md)
+```
+
+Never use:
+- `raw.githubusercontent.com/wiki/` URLs (always shows raw markdown)
+- `.md` extension in wiki URLs (renders incorrectly)
