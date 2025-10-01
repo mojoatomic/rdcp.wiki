@@ -49,6 +49,10 @@
 - [[Basic-Usage#debug-categories|Common Issues]]
 - [[Basic-Usage#debug-categories|Debug Configuration]]
 - [[Authentication-Setup#error-responses|Error Codes]]
+### 🔍 Troubleshooting
+- [Common Issues](Basic-Usage#debug-categories)
+- [Debug Configuration](Basic-Usage#debug-categories)
+- [Error Codes](Authentication-Setup#error-responses)
 
 ---
 
