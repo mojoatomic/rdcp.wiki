@@ -6,7 +6,7 @@
 
 **Migration**: [From Manual Implementation](Migration-Guide) • [Framework Examples](Basic-Usage) • [Publishing Guide](Publishing-Setup)
 
-**Protocol**: [RDCP v1.0 Specification](RDCP-Protocol-Specification.md) • [Implementation Guide](RDCP-Implementation-Guide.md) • [API Reference](API-Reference)
+**Protocol**: [RDCP v1.0 Specification](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-protocol-specification.md) • [Implementation Guide](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-implementation-guide.md) • [API Reference](API-Reference)
 
 ---
 

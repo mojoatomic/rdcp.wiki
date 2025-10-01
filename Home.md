@@ -8,7 +8,7 @@
 [![CI](https://img.shields.io/badge/CI-GitHub%20Actions-active)](TESTING-SUMMARY.md)
 [![Protocol Compliance](https://img.shields.io/badge/RDCP-v1.0%20Compliant-green)](PROTOCOL-COMPLIANCE-REPORT)
 
-> New: Read the in-depth RDCP Technical Analysis and Architecture Overview [[rdcp-technical-analysis]]
+> New: Read the in-depth RDCP Technical Analysis and Architecture Overview [[rdcp-technical-analysis]]
 
 ## What is RDCP SDK?
 
@@ -193,8 +193,8 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 - **[Error Handling](Authentication-Setup.md#error-responses)** - Standard error codes and response formats
 
 ### Protocol Reference (Advanced)
-- Primary spec: [[RDCP-Protocol-Specification]]
-- Implementation guide: [[RDCP-Implementation-Guide]]
+- Primary spec: [RDCP Protocol Specification](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-protocol-specification.md)
+- Implementation guide: [RDCP Implementation Guide](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-implementation-guide.md)
 
 Notes:
 - These are authoritative but dense. Most users should start with the Quick Reference and Demo App pages above.
@@ -256,5 +256,5 @@ Apache License 2.0 — see [LICENSE](https://github.com/mojoatomic/rdcp/blob/mai
 - Integrate: [Installation](Installation.md) → [Basic Usage](Basic-Usage.md)
 - Explore: [Trace Propagation Demo](examples/Trace-Propagation-Demo.md)
 - Deep dive: Protocol references in docs/ (advanced)
-  - [[RDCP-Protocol-Specification]]
-  - [[RDCP-Implementation-Guide]]
+- [RDCP Protocol Specification](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-protocol-specification.md)
+  - [RDCP Implementation Guide](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-implementation-guide.md)
