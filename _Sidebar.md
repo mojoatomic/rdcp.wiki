@@ -25,11 +25,6 @@
 - [[API-Reference|API Reference]]
 
 ### 🛠️ Framework Support
-- [[Basic-Usage#express-js|Express.js]]
-- [[Basic-Usage#fastify|Fastify]]
-- [[Basic-Usage#koa|Koa]]
-- [[Basic-Usage#next-js|Next.js]]
-
 - [Express.js Integration](/mojoatomic/rdcp/wiki/Basic-Usage#expressjs)
 - [Fastify Integration](/mojoatomic/rdcp/wiki/Basic-Usage#fastify)
 - [Koa Integration](/mojoatomic/rdcp/wiki/Basic-Usage#koa)
