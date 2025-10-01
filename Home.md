@@ -142,7 +142,7 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 - [[AI-Agent-Quick-Reference|AI Agent Quick Reference]] — copy/paste setup for agents and automation
 - [[RDCP-Demo-App|RDCP Demo App (In-Memory Jaeger)]] — one-command local demo with Dependencies graph
 - [[Implementation-Status|Implementation Status]] — current state, demos, and observability
-- [[Proof of Capabilities (Test Evidence & Demo Commands)|Proof-of-Capabilities]]
+- [[Proof-of-Capabilities|Proof of Capabilities (Test Evidence & Demo Commands)]]
 - One-liner: `npm run demo:proof` (start demo app first: `npm run dev --prefix packages/rdcp-demo-app`)
 
 ## Getting Started
@@ -188,8 +188,8 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 - **[[PROTOCOL-COMPLIANCE-REPORT|Protocol Compliance]]** - RDCP v1.0 protocol compliance details
 
 ### API Reference
-- **[[RDCP-Implementation-Guide|API Documentation]]** - Complete API reference and endpoint specifications
-- **[[Authentication-Setup#error-responses|Error Handling]]** - Standard error codes and response formats
+- **[API Documentation](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-implementation-guide.md)** - Complete API reference and endpoint specifications
+- **[Error Handling](Authentication-Setup#error-responses)** - Standard error codes and response formats
 
 ### Protocol Reference (Advanced)
 - Primary spec: [RDCP Protocol Specification](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-protocol-specification.md)
