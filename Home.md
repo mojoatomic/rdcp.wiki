@@ -200,7 +200,7 @@ Notes:
 
 ### Development
 - **[[TESTING-SUMMARY|TESTING-SUMMARY]]** - Run and develop tests for the SDK
-- **[[Home#how-to-contribute-to-the-docs|Home#how-to-contribute-to-the-docs]]** - Development setup and contribution guidelines
+- **[[how-to-contribute-to-the-docs|Home#how-to-contribute-to-the-docs]]** - Development setup and contribution guidelines
 - **[[Release-Policy|Release-Policy]]** - SemVer rules, tagging, release notes, retagging criteria, checklist
 - **[[AI-Development-Guidelines|AI-Development-Guidelines]]** - How WARP.md and warp-generic.md guide AI and human development
 
