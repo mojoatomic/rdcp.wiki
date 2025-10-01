@@ -14,7 +14,7 @@
 ### 🔧 Advanced Usage
 - [[Technical Analysis|[rdcp-technical-analysis]]
 
-- [[rdcp-technical-analysis|test]]
+- [[rdcp-technical-analysis|rdcp-technical-analysis]]
 - [[Migration-Guide|Migration Guide]]
 - [Multi-Tenancy](Authentication-Setup#multi-tenancy-support)
 - [Performance Metrics](Basic-Usage#performance-considerations)
