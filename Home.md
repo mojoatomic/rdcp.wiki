@@ -169,14 +169,15 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 - **[[OpenTelemetry-NewRelic-Quickstart|New Relic Quickstart]]** - 10-minute path to New Relic + RDCP correlation
 - **[[OpenTelemetry-Performance-Analysis|Performance Analysis]]** - Benchmarks, overhead measurement, and production tuning
 
-- [[OpenTelemetry-Framework-Examples|Framework Examples]] → [[Framework Examples|OpenTelemetry-Framework-Examples]]
-- [[OpenTelemetry-Migration-Guides|Migration Guides]] → [[Migration Guides|OpenTelemetry-Migration-Guides]]
--  [[OpenTelemetry-Backend-Configurations|Backend Configurations]] → [[Backend Configurations|OpenTelemetry-Backend-Configurations]]
--  [[OpenTelemetry-DataDog-Quickstart|DataDog Quickstart]] → [[DataDog Quickstart|OpenTelemetry-DataDog-Quickstart]]
--  [[OpenTelemetry-NewRelic-Quickstart|New Relic Quickstart]] → [[New Relic Quickstart|OpenTelemetry-NewRelic-Quickstart]]
--  [[OpenTelemetry-Performance-Analysis|Performance Analysis]] → [[Performance Analysis|OpenTelemetry-Performance-Analysis]]
--  [[Enterprise-Security-and-Compliance|Security and Compliance]] → [[Security and Compliance|Enterprise-Security-and-Compliance]]
--  [[Enterprise-Operational-Production-Guide|Operational Production Guide]] → [[Operational Production Guide|Enterprise-Operational-Production-Guide]]
+- [[Framework Examples|OpenTelemetry-Framework-Examples]]** - Production-ready integrations for Express, Next.js, Fastify, Koa
+- [[Migration Guides|OpenTelemetry-Migration-Guides]]** - Step-by-step migration from existing logging to RDCP + OpenTelemetry
+- [[Backend Configurations|OpenTelemetry-Backend-Configurations]]** - Working examples for Jaeger, DataDog, New Relic, and more
+- [[DataDog Quickstart|OpenTelemetry-DataDog-Quickstart]]** - 10-minute path to Datadog APM + RDCP correlation
+- [[New Relic Quickstart|OpenTelemetry-NewRelic-Quickstart]]** - 10-minute path to New Relic + RDCP correlation
+- [[Performance Analysis|OpenTelemetry-Performance-Analysis]]** - Benchmarks, overhead measurement, and production tuning
+
+- [[Security and Compliance|Enterprise-Security-and-Compliance]]
+- [[Operational Production Guide|Enterprise-Operational-Production-Guide]]
 
 ### Enterprise Deployment
 - **[[Enterprise-Security-and-Compliance|Security and Compliance]]** - Data protection, audit trails, retention, and regulatory mapping
