@@ -147,11 +147,11 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 
 ## Getting Started
 
-- [[Client-SDK-Demo|Client SDK Demo]]
+- **[[Client-SDK-Demo|Client SDK Demo]]
 - **[[Installation|Installation]]** - Install and setup the RDCP SDK
 - **[[Basic-Usage|Basic Usage]]** - Quick integration examples for all supported frameworks
 - **[[Rate-Limiting|Rate Limiting]]** - Configuration, standard headers, and structured error details
-- **[[Monitoring|Monitoring & Metrics]]** - /status measured metrics and optional Prometheus /metrics
+- **[[Monitoring|Monitoring and Metrics]]** - /status measured metrics and optional Prometheus /metrics
 
 ### Framework Integration
 - **[Express.js Integration](/mojoatomic/rdcp/wiki/Basic-Usage#expressjs)** - Complete Express.js middleware setup
