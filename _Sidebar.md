@@ -20,6 +20,7 @@
 ### 📦 Development
 - [[Implementation-Status|Implementation Status]]
 - [[JavaScript-vs-TypeScript-Boundaries|JavaScript vs TypeScript Boundaries]]
+- [[Core-Package-Boundaries|Core Package Boundaries]]
 - [[Publishing-Setup|Publishing Setup]]
 - [Contributing](Home#how-to-contribute-to-the-docs)
 - [[API-Reference|API Reference]]
