@@ -140,9 +140,9 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 
 #### More Resources
 - [[AI-Agent-Quick-Reference|AI Agent Quick Reference]] — copy/paste setup for agents and automation
-- [[RDCP-Demo-App|RDCP Demo App (In-Memory Jaeger)]] — one-command local demo with Dependencies graph
+- [[RDCP-Demo-App|RDCP-Demo-App]] — one-command local demo with Dependencies graph
 - [[Implementation-Status|Implementation Status]] — current state, demos, and observability
-- [[Proof-of-Capabilities|Proof of Capabilities (Test Evidence & Demo Commands)]]
+- [[Proof-of-Capabilities|Proof-of-Capabilities (Test Evidence & Demo Commands)]]
 - One-liner: `npm run demo:proof` (start demo app first: `npm run dev --prefix packages/rdcp-demo-app`)
 
 ## Getting Started
