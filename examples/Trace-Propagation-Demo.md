@@ -12,7 +12,7 @@ This demonstration showcases distributed tracing across microservices with RDCP 
 
 ```
 ┌─────────────────┐    HTTP Requests     ┌─────────────────┐
-│ upstream-service│ ────────────────────▶ │ rdcp-demo-app   │
+│ upstream-service│ ────────────────────▶│ rdcp-demo-app   │
 │ (port 3001)     │ ◀──── Responses ──── │ (port 3000)     │
 │                 │                      │                 │
 │ • Parent spans  │                      │ • Child spans   │
