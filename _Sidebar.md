@@ -3,13 +3,9 @@
 ### 🚀 Getting Started
 - [[Home|Home]]
 - [[AI-Agent-Quick-Reference|AI Agent Quick Reference]]
-- [[RDCP-Demo-App|RDCP Demo App (In-Memory Jaeger)]]
-
+- [[RDCP-Demo-App|RDCP Demo App]]
 - [[Installation]]
 - [[Basic-Usage]]
-
-- [[RDCP-Demo-App|RDCP Demo App]]
-
 
 ### 🔐 Security & Auth
 - [[Authentication-Setup|Authentication Setup]]
