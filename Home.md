@@ -186,6 +186,7 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 - **[[Migration-Guide|Migration Guide]]** - Migrate from manual RDCP implementation to SDK
 - **[[API-Reference|Client SDK]]** - Use the client SDK to consume RDCP endpoints
 - **[[PROTOCOL-COMPLIANCE-REPORT|Protocol Compliance]]** - RDCP v1.0 protocol compliance details
+- **[[API-Reference|test]]
 
 ### API Reference
 - **[[RDCP-Implementation-Guide|API Documentation]]** - Complete API reference and endpoint specifications
