@@ -169,12 +169,9 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 - **[[New Relic Quickstart|OpenTelemetry-NewRelic-Quickstart]]** - 10-minute path to New Relic + RDCP correlation
 - **[[Performance Analysis|OpenTelemetry-Performance-Analysis]]** - Benchmarks, overhead measurement, and production tuning
 
-- [[Security and Compliance|Enterprise-Security-and-Compliance]]
-- [[Operational Production Guide|Enterprise-Operational-Production-Guide]]
-
 ### Enterprise Deployment
-- **[[Enterprise-Security-and-Compliance|Security and Compliance]]** - Data protection, audit trails, retention, and regulatory mapping
-- **[[Enterprise-Operational-Production-Guide|Operational Production Guide]]** - Authentication at scale, rate limiting, multi-tenancy
+- **[[Security and Compliance|Enterprise-Security-and-Compliance]]** - Data protection, audit trails, retention, and regulatory mapping
+- **[[Operational Production Guide|Enterprise-Operational-Production-Guide]]** - Authentication at scale, rate limiting, multi-tenancy
 - **[[Enterprise-Deployment-Patterns|Enterprise Deployment Patterns]]** - Kubernetes, service mesh, and collector architectures
 
 ### Authentication & Security
