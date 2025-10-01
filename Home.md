@@ -199,10 +199,10 @@ Notes:
 - These are authoritative but dense. Most users should start with the Quick Reference and Demo App pages above.
 
 ### Development
-- **[[TESTING-SUMMARY|Testing]]** - Run and develop tests for the SDK
-- **[[Home#how-to-contribute-to-the-docs|Contributing]]** - Development setup and contribution guidelines
-- **[[Release-Policy|Release & Tagging Policy]]** - SemVer rules, tagging, release notes, retagging criteria, checklist
-- **[[AI-Development-Guidelines|AI Development Guidelines]]** - How WARP.md and warp-generic.md guide AI and human development
+- **[[TESTING-SUMMARY|TESTING-SUMMARY]]** - Run and develop tests for the SDK
+- **[[Home#how-to-contribute-to-the-docs|Home#how-to-contribute-to-the-docs]]** - Development setup and contribution guidelines
+- **[[Release-Policy|Release-Policy]]** - SemVer rules, tagging, release notes, retagging criteria, checklist
+- **[[AI-Development-Guidelines|AI-Development-Guidelines]]** - How WARP.md and warp-generic.md guide AI and human development
 
 ## Features
 
