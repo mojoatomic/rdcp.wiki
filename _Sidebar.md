@@ -9,17 +9,9 @@
 
 ### 🔐 Security & Auth
 - [[Authentication-Setup|Authentication Setup]]
-- [[Authentication-Setup#security-levels|Security Levels]]
-
-- [[Authentication-Setup|Authentication Setup]]
 - [Security Levels](Authentication-Setup#security-levels)
 
 ### 🔧 Advanced Usage
-- [[rdcp-technical-analysis|Technical Analysis]]
-- [[Migration-Guide|Migration Guide]]
-- [[Authentication-Setup#multi-tenancy-support|Multi-Tenancy]]
-- [[Basic-Usage#performance-considerations|Performance Metrics]]
-
 - [[rdcp-technical-analysis|Technical Analysis]]
 - [[Migration-Guide|Migration Guide]]
 - [Multi-Tenancy](Authentication-Setup#multi-tenancy-support)
