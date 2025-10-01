@@ -56,7 +56,7 @@ Options summary:
 - refreshThresholdMs: non-blocking refresh when nearing TTL expiry
 - ETag/304: conditional GET; 304 returns cached body without extending TTL
 
-See also: [JWKS Cache Stores (Production Patterns)](JWKS-Cache-Stores.md) for Redis, DynamoDB, Vercel KV, K8s Secrets, encryption-at-rest, metrics, and multi-region patterns.
+See also: [JWKS Cache Stores (Production Patterns)](JWKS-Cache-Stores) for Redis, DynamoDB, Vercel KV, K8s Secrets, encryption-at-rest, metrics, and multi-region patterns.
 
 ## Security notes
 - Only asymmetric public keys are published (RSA/EC). Symmetric keys (HS256) are never exposed.

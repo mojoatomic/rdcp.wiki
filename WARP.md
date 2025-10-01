@@ -41,3 +41,10 @@ Standard Markdown links: Use only for repo docs or external URLs:
 Never use:
 - `raw.githubusercontent.com/wiki/` URLs (always shows raw markdown)
 - `.md` extension in wiki URLs (renders incorrectly)
+
+## GitHub Wiki Links - Definitive Rules
+
+1. Root-level pages: Use `[[Page-Name|Display Text]]`
+2. Subdirectory pages: Use `[Display Text](subdir/Page-Name)`
+3. Never use: `[[subdir/Page-Name]]` (doesn't work)
+4. Never use: `raw.githubusercontent.com` URLs
