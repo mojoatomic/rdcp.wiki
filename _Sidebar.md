@@ -21,7 +21,7 @@
 - [[Implementation-Status|Implementation Status]]
 - [[JavaScript-vs-TypeScript-Boundaries|JavaScript vs TypeScript Boundaries]]
 - [[Publishing-Setup|Publishing Setup]]
-- [[Home#how-to-contribute-to-the-docs|Contributing]]
+- [Contributing](Home#how-to-contribute-to-the-docs)
 - [[API-Reference|API Reference]]
 
 ### 🛠️ Framework Support
