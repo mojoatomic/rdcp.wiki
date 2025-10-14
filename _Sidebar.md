@@ -13,7 +13,7 @@
 - [Security Levels](Authentication-Setup#security-levels)
 
 ### 🔧 Advanced Usage
-- [[Application-Control-Plane-Concepts|Application Control Plane]]
+- [[Application-Control-Plane-Concepts|Application-Control-Plane-Concepts]]
 - [[rdcp-technical-analysis|rdcp-technical-analysis]]
 - [[Migration-Guide|Migration Guide]]
 - [[Multi-Tenancy|Multi-Tenancy]]
