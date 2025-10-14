@@ -86,4 +86,4 @@ import {
 
 ## Centralized JSON Schema definitions ($defs)
 
-A machine-readable set of domain-specific primitives is provided at [[Protocol-Schemas]] (`docs/schemas/defs.json` mirrored in wiki). Downstream schemas should reference these via `$ref` instead of inlining patterns. This improves consistency between documentation, validation, and implementations.
+A machine-readable set of domain-specific primitives is provided in `docs/schemas/defs.json` (mirrored in wiki). Downstream schemas should reference these via `$ref` instead of inlining patterns. This improves consistency between documentation, validation, and implementations.

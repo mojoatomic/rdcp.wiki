@@ -29,8 +29,8 @@ For the complete content, see the canonical source above.
 
 WRONG – will not work:
 ```markdown
-[[examples/RDCP-Demo-App]]
-[[examples/Trace-Propagation-Demo]]
+[[examples/RDCP-Demo-App]]  // ❌ subdirectory paths don't work
+[[examples/Trace-Propagation-Demo]]  // ❌ subdirectory paths don't work
 ```
 
 Why: GitHub Wiki flattens all pages regardless of git repo folder structure. All pages are accessible by filename only.
