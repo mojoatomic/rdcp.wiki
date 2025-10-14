@@ -9,7 +9,7 @@
 
 ### 🔐 Security & Auth
 - [[Authentication-Setup|Authentication Setup]]
-- [[JWT-Role-Based-Middleware-Examples|JWT Role-Based Middleware]]
+- [[JWT-Role-Based-Middleware-Examples|JWT-Role-Based-Middleware-Examples]]
 - [Security Levels](Authentication-Setup#security-levels)
 
 ### 🔧 Advanced Usage
