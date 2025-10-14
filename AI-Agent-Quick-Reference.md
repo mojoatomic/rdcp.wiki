@@ -286,3 +286,13 @@ Done. This page contains everything an AI agent needs to bootstrap RDCP in a pro
 - Add endpoints to your service: [Basic Usage](Basic-Usage)
 - Confirm current repo status: [Implementation Status](Implementation-Status)
 - Deep-dive: Protocol references in docs/ (advanced)
+
+## Advanced Implementation Guides
+For complex production scenarios, see our comprehensive implementation guides:
+- [Application Control Plane Concepts](Application-Control-Plane-Concepts) - Complete guide to runtime controls with feature flags and configs
+- [Client Fetch API Examples](Client-Fetch-API-Examples) - Direct HTTP API consumption without SDK
+- [JWT Role-Based Middleware Examples](JWT-Role-Based-Middleware-Examples) - Complete JWT auth middleware with method authorization
+- [Multi-Tenancy](Multi-Tenancy) - End-to-end multi-tenant isolation and management
+- [Audit Trail](Audit-Trail) - Production audit implementation with compliance automation
+- [Integration Scenarios](Integration-Scenarios) - Integration patterns with monitoring tools, service mesh, and incident response
+- [Tracing Library Integration Examples](Tracing-Library-Integration-Examples) - Dynamic tracing integration beyond basic OpenTelemetry setup
