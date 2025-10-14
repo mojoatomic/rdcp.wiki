@@ -9,12 +9,15 @@
 
 ### 🔐 Security & Auth
 - [[Authentication-Setup|Authentication Setup]]
+- [[JWT-Role-Based-Middleware-Examples|JWT Role-Based Middleware]]
 - [Security Levels](Authentication-Setup#security-levels)
 
 ### 🔧 Advanced Usage
+- [[Application-Control-Plane-Concepts|Application Control Plane]]
 - [[rdcp-technical-analysis|rdcp-technical-analysis]]
 - [[Migration-Guide|Migration Guide]]
-- [Multi-Tenancy](Authentication-Setup#multi-tenancy-support)
+- [[Multi-Tenancy|Multi-Tenancy]]
+- [[Audit-Trail|Audit Trail]]
 - [Performance Metrics](Basic-Usage#performance-considerations)
 
 ### 📦 Development
@@ -32,6 +35,9 @@
 - [Next.js Integration](/mojoatomic/rdcp/wiki/Basic-Usage#nextjs-app-router)
 
 ### 📚 Examples
+- [[Client-Fetch-API-Examples|Client Fetch API Examples]]
+- [[Tracing-Library-Integration-Examples|Tracing Library Integration]]
+- [[Integration-Scenarios|Integration Scenarios]]
 - [[Trace-Propagation-Demo|Trace Propagation Demo]]
 - [[RDCP-Demo-App|RDCP Demo App]]
 
