@@ -35,5 +35,18 @@ Who this helps
 - Human developers: onboard quickly, understand architectural constraints, and follow proven patterns.
 - AI development workflows: provide the context needed to make appropriate technical decisions within project constraints.
 
+## Documentation Quality Standards
+
+The RDCP SDK follows comprehensive documentation patterns that provide complete working examples rather than configuration snippets. When contributing or generating documentation:
+
+- **Complete Implementation Examples**: Show full working code, not just configuration (see [[Rate-Limiting|Rate Limiting]], [[Multi-Tenancy]], [[Audit-Trail|Audit Trail]])
+- **End-to-End Flows**: Document complete workflows from setup to production (see [[Integration-Scenarios|Integration Scenarios]])
+- **Client-Side Patterns**: Include both SDK and direct HTTP examples (see [[Client-Fetch-API-Examples|Client Fetch API Examples]])
+- **Production-Ready Patterns**: Show real-world implementations with monitoring, compliance, and security (see [[JWT-Role-Based-Middleware-Examples|JWT Role-Based Middleware Examples]])
+- **Architectural Context**: Explain how components work together (see [[Application-Control-Plane-Concepts|Application Control Plane Concepts]])
+
+These patterns ensure AI assistants can generate accurate, complete implementations based on our documentation.
+
 Contributing
 - These guidelines are living documents. Iterate, augment, and enhance as the project evolves.
+- Follow the comprehensive documentation patterns established in our advanced implementation guides.
