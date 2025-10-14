@@ -117,6 +117,189 @@ expect(res.body?.error?.code).toBe('RDCP_VALIDATION_ERROR')
 expect(res.body?.error?.details).toBeTruthy()
 ```
 
+## Client-Side Error Handling Patterns
+
+### JavaScript Fetch API Error Handling
+
+```javascript
+// Robust RDCP client error handler
+async function handleRDCPRequest(url, options = {}) {
+  try {
+    const response = await fetch(url, options)
+    
+    if (!response.ok) {
+      const errorData = await response.json()
+      const rdcpError = errorData.error
+      
+      // Handle specific RDCP error codes
+      switch (rdcpError?.code) {
+        case 'RDCP_AUTH_REQUIRED':
+        case 'RDCP_INVALID_TOKEN':
+        case 'RDCP_TOKEN_EXPIRED':
+          throw new RDCPAuthError(rdcpError.message, rdcpError.code)
+          
+        case 'RDCP_FORBIDDEN':
+          throw new RDCPForbiddenError(rdcpError.message, rdcpError.details)
+          
+        case 'RDCP_RATE_LIMITED':
+          const retryAfter = rdcpError.details?.retryAfterSec || 60
+          throw new RDCPRateLimitError(rdcpError.message, retryAfter)
+          
+        case 'RDCP_VALIDATION_ERROR':
+          throw new RDCPValidationError(rdcpError.message, rdcpError.details)
+          
+        case 'RDCP_NOT_FOUND':
+          throw new RDCPNotFoundError(rdcpError.message)
+          
+        default:
+          throw new RDCPError(rdcpError.message, rdcpError.code, response.status)
+      }
+    }
+    
+    return response.json()
+  } catch (error) {
+    if (error instanceof RDCPError) {
+      throw error
+    }
+    // Network or parse errors
+    throw new RDCPNetworkError(`Request failed: ${error.message}`)
+  }
+}
+
+// Custom Error Classes
+class RDCPError extends Error {
+  constructor(message, code, status) {
+    super(message)
+    this.name = 'RDCPError'
+    this.code = code
+    this.status = status
+  }
+}
+
+class RDCPAuthError extends RDCPError {
+  constructor(message, code) {
+    super(message, code, 401)
+    this.name = 'RDCPAuthError'
+  }
+}
+
+class RDCPForbiddenError extends RDCPError {
+  constructor(message, details) {
+    super(message, 'RDCP_FORBIDDEN', 403)
+    this.name = 'RDCPForbiddenError'
+    this.details = details
+  }
+}
+
+class RDCPRateLimitError extends RDCPError {
+  constructor(message, retryAfterSec) {
+    super(message, 'RDCP_RATE_LIMITED', 429)
+    this.name = 'RDCPRateLimitError'
+    this.retryAfterSec = retryAfterSec
+  }
+}
+
+class RDCPValidationError extends RDCPError {
+  constructor(message, details) {
+    super(message, 'RDCP_VALIDATION_ERROR', 400)
+    this.name = 'RDCPValidationError'
+    this.details = details
+  }
+}
+
+class RDCPNotFoundError extends RDCPError {
+  constructor(message) {
+    super(message, 'RDCP_NOT_FOUND', 404)
+    this.name = 'RDCPNotFoundError'
+  }
+}
+
+class RDCPNetworkError extends Error {
+  constructor(message) {
+    super(message)
+    this.name = 'RDCPNetworkError'
+  }
+}
+```
+
+### Usage Examples with Error Handling
+
+```javascript
+// Enable debug categories with proper error handling
+async function enableDebugging(categories) {
+  try {
+    const result = await handleRDCPRequest('/rdcp/v1/control', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-API-Key': process.env.RDCP_API_KEY,
+        'X-RDCP-Auth-Method': 'api-key',
+        'X-RDCP-Client-ID': 'my-app'
+      },
+      body: JSON.stringify({
+        action: 'enable',
+        categories: categories
+      })
+    })
+    
+    console.log('Debug categories enabled:', result)
+    return result
+    
+  } catch (error) {
+    if (error instanceof RDCPAuthError) {
+      console.error('Authentication failed:', error.message)
+      // Redirect to login or refresh token
+    } else if (error instanceof RDCPForbiddenError) {
+      console.error('Insufficient permissions:', error.message)
+      // Show permission error to user
+    } else if (error instanceof RDCPRateLimitError) {
+      console.warn(`Rate limited. Retry in ${error.retryAfterSec} seconds`)
+      // Implement exponential backoff
+      setTimeout(() => enableDebugging(categories), error.retryAfterSec * 1000)
+    } else if (error instanceof RDCPValidationError) {
+      console.error('Invalid request:', error.details)
+      // Show validation errors to user
+    } else {
+      console.error('Unexpected error:', error.message)
+      // Generic error handling
+    }
+    throw error
+  }
+}
+
+// Retry wrapper with exponential backoff
+async function withRetry(fn, maxRetries = 3) {
+  for (let attempt = 1; attempt <= maxRetries; attempt++) {
+    try {
+      return await fn()
+    } catch (error) {
+      if (error instanceof RDCPRateLimitError && attempt < maxRetries) {
+        const delay = Math.min(error.retryAfterSec * 1000, 60000) // Cap at 60s
+        console.log(`Attempt ${attempt} failed, retrying in ${delay}ms`)
+        await new Promise(resolve => setTimeout(resolve, delay))
+        continue
+      }
+      
+      if (error instanceof RDCPNetworkError && attempt < maxRetries) {
+        const delay = Math.pow(2, attempt) * 1000 // Exponential backoff
+        console.log(`Network error, retrying in ${delay}ms`)
+        await new Promise(resolve => setTimeout(resolve, delay))
+        continue
+      }
+      
+      throw error // Don't retry auth/validation errors
+    }
+  }
+}
+
+// Usage
+try {
+  await withRetry(() => enableDebugging(['DATABASE', 'API_ROUTES']))
+} catch (error) {
+  console.error('Failed after all retries:', error.message)
+}
+```
+
 Recommendations
 - Always return protocol and timestamp in errors for operational consistency
 - Include requestId when available for correlation

@@ -7,14 +7,14 @@ This page documents the public module surface at a glance. It complements the gu
 How to import
 - Node/CommonJS
   ```js path=null start=null
-  const { adapters, auth, utils, RDCPHttpClient, RDCPClientError, debug, enableDebugCategories, setTraceProvider } = require('@rdcp/server')
+  const { adapters, auth, utils, RDCPHttpClient, RDCPClientError, debug, enableDebugCategories, setTraceProvider } = require('@rdcp.dev/server')
   ```
 - ESM
   ```js path=null start=null
-  import { adapters, auth, utils, RDCPHttpClient, RDCPClientError, debug, enableDebugCategories, setTraceProvider } from '@rdcp/server'
+  import { adapters, auth, utils, RDCPHttpClient, RDCPClientError, debug, enableDebugCategories, setTraceProvider } from '@rdcp.dev/server'
   ```
 
-Root exports (@rdcp/server)
+Root exports (@rdcp.dev/server)
 - adapters
   - express.createRDCPMiddleware(reqOptions)
   - fastify.createRDCPMiddleware(reqOptions), fastify.createRDCPPlugin(opts)
@@ -38,14 +38,14 @@ Root exports (@rdcp/server)
   - enableDebugCategories(["API_ROUTES", "DATABASE", ...])
   - setTraceProvider(provider|null)
 
-Auth entrypoint (@rdcp/server/auth)
+Auth entrypoint (@rdcp.dev/server/auth)
 - validateRDCPAuth(req)
 - Basic/Standard/Enterprise helpers are available via root auth exports
 
-Server entrypoint (@rdcp/server/server)
+Server entrypoint (@rdcp.dev/server/server)
 - Framework adapter creators organized as above under adapters
 
-Client entrypoint (@rdcp/server/client)
+Client entrypoint (@rdcp.dev/server/client)
 - RDCPClient(config)
   - discover(useCache?)
   - getDebugInfo()

@@ -147,9 +147,11 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 
 ## Getting Started
 
-- **[[Client-SDK-Demo|Client SDK Demo]]
+- **[[Client-SDK-Demo|Client SDK Demo]]**
 - **[[Installation|Installation]]** - Install and setup the RDCP SDK
 - **[[Basic-Usage|Basic Usage]]** - Quick integration examples for all supported frameworks
+- **[[Application-Control-Plane-Concepts|Application Control Plane Concepts]]** - Complete guide to implementing runtime controls with feature flags, numeric configs, and enums
+- **[[Client-Fetch-API-Examples|Client Fetch API Examples]]** - Direct fetch() examples for all RDCP operations with proper headers
 - **[[Rate-Limiting|Rate Limiting]]** - Configuration, standard headers, and structured error details
 - **[[Monitoring|Monitoring]]** - /status measured metrics and optional Prometheus /metrics
 
@@ -159,8 +161,14 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 - **[Koa Integration](/mojoatomic/rdcp/wiki/Basic-Usage#koa)** - Koa middleware integration
 - **[Next.js Integration](/mojoatomic/rdcp/wiki/Basic-Usage#nextjs-app-router)** - Next.js App Router implementation
 
+### Advanced Implementation Guides
+- **[[Integration-Scenarios|Integration Scenarios]]** - Complete integration patterns with monitoring tools, service mesh, incident response workflows, and architectural context
+- **[[Audit-Trail|Audit Trail]]** - Comprehensive audit trail implementation with structured logging, compliance automation, and monitoring integration
+- **[[Multi-Tenancy|Multi-Tenancy]]** - End-to-end multi-tenancy with complete tenant isolation, data governance, and operational workflows
+
 ### OpenTelemetry Integration
 - [[Trace-Propagation-Demo|Trace Propagation Demo]] — upstream → rdcp-demo-app with cross-service tracing
+- **[[Tracing-Library-Integration-Examples|Tracing Library Integration Examples]]** - Dynamic sampling rate control with numeric validation and RDCP endpoints
 - **[[OpenTelemetry-Overview|OpenTelemetry Overview]]** - Enterprise-grade trace correlation with RDCP debug logs
 - **[[Framework Examples|OpenTelemetry-Framework-Examples]]** - Production-ready integrations for Express, Next.js, Fastify, Koa
 - **[[Migration Guides|OpenTelemetry-Migration-Guides]]** - Step-by-step migration from existing logging to RDCP + OpenTelemetry
@@ -176,6 +184,7 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 
 ### Authentication & Security
 - **[[Authentication-Setup|Authentication Setup]]** - 3 security levels: Basic, Standard, Enterprise
+- **[[JWT-Role-Based-Middleware-Examples|JWT Role-Based Middleware Examples]]** - Complete JWT middleware with HTTP method authorization (GET vs PUT/POST)
 - **[Multi-Tenancy](Authentication-Setup#multi-tenancy-support)** - Tenant isolation and context management
 - **[[Error-Responses|Error Responses]]** - Standardized error schema, codes, and assertions
 - **[[Testing-Helpers|Testing Helpers]]** - JWT scopes, mTLS simulation, hybrid and tenant patterns

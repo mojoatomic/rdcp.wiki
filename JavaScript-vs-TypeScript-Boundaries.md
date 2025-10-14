@@ -91,14 +91,14 @@ export function debugSystemDiscovery(req: Request, res: Response): void {
 ### ✅ Correct: Documentation Example (JavaScript)  
 ```javascript
 // docs/examples/basic-integration.js
-const rdcp = require('@rdcp/server')
+const rdcp = require('@rdcp.dev/server')
 app.use('/rdcp', rdcp.middleware())
 ```
 
 ### ❌ Wrong: Converting docs to TypeScript
 ```typescript
 // docs/examples/basic-integration.ts ← DON'T DO THIS
-import rdcp from '@rdcp/server'  // Too specific, limits compatibility
+import rdcp from '@rdcp.dev/server'  // Too specific, limits compatibility
 ```
 
 ## Key Takeaway

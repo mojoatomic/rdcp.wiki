@@ -8,7 +8,7 @@ This guide covers how to prepare and publish the RDCP SDK to NPM for production 
 
 ```json
 {
-  "name": "@rdcp/server",
+  "name": "@rdcp.dev/server",
   "version": "1.0.0",
   "description": "Server utilities for Runtime Debug Control Protocol (RDCP) v1.0 implementation",
   "main": "src/index.js",
@@ -32,7 +32,7 @@ This guide covers how to prepare and publish the RDCP SDK to NPM for production 
 
 ### Pre-Publication Checklist
 
-- [ ] **Package name available**: `@rdcp/server` (check `npm info @rdcp/server`)
+- [ ] **Package name available**: `@rdcp.dev/server` (check `npm info @rdcp.dev/server`)
 - [ ] **Version strategy**: Using semantic versioning (1.0.0)
 - [ ] **License**: Apache-2.0 (suitable for open source)
 - [ ] **Main entry points**: Properly configured exports
@@ -56,7 +56,7 @@ npm whoami
 
 ```bash
 # Create @rdcp organization on npmjs.com
-# This allows publishing scoped packages like @rdcp/server, @rdcp/client
+# This allows publishing scoped packages like @rdcp.dev/server, @rdcp/client
 ```
 
 ### 3. Enable Two-Factor Authentication
@@ -196,9 +196,9 @@ npm install ./rdcp-server-1.0.0.tgz -g
 rdcp-server --version # If CLI exists
 
 # Verify all exports work
-node -e "console.log(require('@rdcp/server'))"
-node -e "console.log(require('@rdcp/server/adapters'))"
-node -e "console.log(require('@rdcp/server/auth'))"
+node -e "console.log(require('@rdcp.dev/server'))"
+node -e "console.log(require('@rdcp.dev/server/adapters'))"
+node -e "console.log(require('@rdcp.dev/server/auth'))"
 ```
 
 ### 2. Publish to NPM
@@ -210,7 +210,7 @@ npm publish --dry-run
 # Publish to public NPM registry
 npm publish
 
-# Publish scoped package as public (if using @rdcp/server)
+# Publish scoped package as public (if using @rdcp.dev/server)
 npm publish --access public
 
 # Publish with specific tag (for pre-releases)
@@ -222,16 +222,16 @@ npm publish --tag alpha
 
 ```bash
 # Verify package is available
-npm info @rdcp/server
+npm info @rdcp.dev/server
 
 # Test installation from NPM
 mkdir test-install
 cd test-install
 npm init -y
-npm install @rdcp/server
+npm install @rdcp.dev/server
 
 # Test basic functionality
-node -e "const {adapters, auth} = require('@rdcp/server'); console.log('✅ Package installed successfully')"
+node -e "const {adapters, auth} = require('@rdcp.dev/server'); console.log('✅ Package installed successfully')"
 ```
 
 ## Distribution Tags
@@ -244,28 +244,28 @@ npm publish                    # Automatically tagged as 'latest'
 
 # Beta releases (pre-release features)
 npm publish --tag beta
-npm install @rdcp/server@beta
+npm install @rdcp.dev/server@beta
 
 # Alpha releases (early development)
 npm publish --tag alpha
-npm install @rdcp/server@alpha
+npm install @rdcp.dev/server@alpha
 
 # LTS releases (long-term support)
-npm dist-tag add @rdcp/server@1.0.0 lts
-npm install @rdcp/server@lts
+npm dist-tag add @rdcp.dev/server@1.0.0 lts
+npm install @rdcp.dev/server@lts
 ```
 
 ### Managing Tags
 
 ```bash
 # List all tags
-npm dist-tag ls @rdcp/server
+npm dist-tag ls @rdcp.dev/server
 
 # Move latest tag to specific version
-npm dist-tag add @rdcp/server@1.0.1 latest
+npm dist-tag add @rdcp.dev/server@1.0.1 latest
 
 # Remove tag
-npm dist-tag rm @rdcp/server beta
+npm dist-tag rm @rdcp.dev/server beta
 ```
 
 ## Security Considerations
@@ -290,13 +290,13 @@ npm audit --audit-level=critical
 
 ```bash
 # Set package access (for scoped packages)
-npm access public @rdcp/server    # Make public
-npm access restricted @rdcp/server # Make private (paid accounts)
+npm access public @rdcp.dev/server    # Make public
+npm access restricted @rdcp.dev/server # Make private (paid accounts)
 
 # Grant access to collaborators
-npm owner add username @rdcp/server
-npm owner list @rdcp/server
-npm owner remove username @rdcp/server
+npm owner add username @rdcp.dev/server
+npm owner list @rdcp.dev/server
+npm owner remove username @rdcp.dev/server
 ```
 
 ### 3. Package Integrity
@@ -307,7 +307,7 @@ npm config set sign-git-commits true
 npm config set sign-git-tags true
 
 # Verify package integrity after publication
-npm info @rdcp/server dist.integrity
+npm info @rdcp.dev/server dist.integrity
 ```
 
 ## Automated Publishing (CI/CD)
@@ -385,23 +385,23 @@ npm install
 
 ```bash
 # Deprecate specific version
-npm deprecate @rdcp/server@1.0.0 "Security vulnerability, please update"
+npm deprecate @rdcp.dev/server@1.0.0 "Security vulnerability, please update"
 
 # Deprecate entire package
-npm deprecate @rdcp/server "Package is no longer maintained"
+npm deprecate @rdcp.dev/server "Package is no longer maintained"
 
 # Undeprecate if needed
-npm deprecate @rdcp/server@1.0.0 ""
+npm deprecate @rdcp.dev/server@1.0.0 ""
 ```
 
 ### 3. Package Statistics
 
 ```bash
 # View download statistics
-npm info @rdcp/server
+npm info @rdcp.dev/server
 
 # Detailed stats (use online tools like npmstat.com)
-curl https://api.npmjs.org/downloads/point/last-month/@rdcp/server
+curl https://api.npmjs.org/downloads/point/last-month/@rdcp.dev/server
 ```
 
 ## Rollback Process
@@ -410,10 +410,10 @@ curl https://api.npmjs.org/downloads/point/last-month/@rdcp/server
 
 ```bash
 # Remove published version (within 24 hours)
-npm unpublish @rdcp/server@1.0.1
+npm unpublish @rdcp.dev/server@1.0.1
 
 # Unpublish entire package (dangerous - use sparingly)
-npm unpublish @rdcp/server --force
+npm unpublish @rdcp.dev/server --force
 
 # Better approach: Publish patch version with fix
 npm version patch
@@ -432,7 +432,7 @@ npm version patch  # 1.0.1 -> 1.0.2
 npm publish
 
 # Deprecate broken version
-npm deprecate @rdcp/server@1.0.1 "Broken version, use 1.0.2+"
+npm deprecate @rdcp.dev/server@1.0.1 "Broken version, use 1.0.2+"
 ```
 
 ## Publishing Checklist
@@ -450,8 +450,8 @@ npm deprecate @rdcp/server@1.0.1 "Broken version, use 1.0.2+"
 ### Publication
 - [ ] Dry run completed (`npm publish --dry-run`)
 - [ ] Published successfully (`npm publish`)
-- [ ] Package is available (`npm info @rdcp/server`)
-- [ ] Installation works (`npm install @rdcp/server`)
+- [ ] Package is available (`npm info @rdcp.dev/server`)
+- [ ] Installation works (`npm install @rdcp.dev/server`)
 - [ ] Basic functionality verified
 
 ### Post-Publication
@@ -468,7 +468,7 @@ npm deprecate @rdcp/server@1.0.1 "Broken version, use 1.0.2+"
 **Issue 1: Package name already exists**
 ```bash
 # Check if name is available
-npm info @rdcp/server
+npm info @rdcp.dev/server
 # If exists, choose different name or contact owner
 
 # Alternative names:
@@ -491,7 +491,7 @@ npm profile get
 **Issue 3: Version conflicts**
 ```bash
 # Check current published versions
-npm view @rdcp/server versions --json
+npm view @rdcp.dev/server versions --json
 
 # Increment version appropriately
 npm version patch  # or minor/major

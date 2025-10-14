@@ -12,7 +12,7 @@ The goal is to create a flexible, enterprise-grade integration that allows custo
 
 ### Core Package Structure
 ```
-@rdcp/server                 # Core RDCP functionality (current)
+@rdcp.dev/server                 # Core RDCP functionality (current)
 @rdcp.dev/otel-plugin           # OpenTelemetry integration (planned)
 @rdcp/examples              # Integration examples (planned)
 ```
@@ -80,7 +80,7 @@ export class RDCPDebugger {
 #### Plugin Implementation
 ```typescript
 import { trace } from '@opentelemetry/api'
-import { TraceProvider, TraceContext } from '@rdcp/server'
+import { TraceProvider, TraceContext } from '@rdcp.dev/server'
 
 export class OpenTelemetryProvider implements TraceProvider {
   getCurrentTraceContext(): TraceContext | null {
@@ -120,7 +120,7 @@ export function setupRDCPWithOpenTelemetry() {
 #### Simple Integration
 ```typescript
 // Customer code - Basic RDCP
-import { RDCPClient } from '@rdcp/server'
+import { RDCPClient } from '@rdcp.dev/server'
 
 const rdcp = new RDCPClient({
   apiKey: process.env.RDCP_API_KEY,
@@ -134,7 +134,7 @@ rdcp.debug.database('Query executed', { sql: 'SELECT...' })
 #### Enhanced Integration with OpenTelemetry
 ```typescript
 // Customer code - With OpenTelemetry correlation
-import { RDCPClient } from '@rdcp/server'
+import { RDCPClient } from '@rdcp.dev/server'
 import { setupRDCPWithOpenTelemetry } from '@rdcp.dev/otel-plugin'
 
 const rdcp = new RDCPClient({
@@ -242,7 +242,7 @@ Works with any OpenTelemetry-compatible backend:
 
 ### What's Available Now
 
-**Core SDK (`@rdcp/server`):**
+**Core SDK (`@rdcp.dev/server`):**
 - ✅ `TraceProvider` interface
 - ✅ `setTraceProvider()` function
 - ✅ Enhanced debug system with trace correlation

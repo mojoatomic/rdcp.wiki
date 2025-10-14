@@ -77,8 +77,8 @@ const middleware = adapters.express.createRDCPMiddleware({
 
 ### **✅ Package Distribution**
 **Status**: Dual format working correctly
-- **CommonJS**: `require('@rdcp/server')` returns all exports
-- **ESM**: `import('@rdcp/server')` returns all exports
+- **CommonJS**: `require('@rdcp.dev/server')` returns all exports
+- **ESM**: `import('@rdcp.dev/server')` returns all exports
 - **TypeScript**: Full type definitions included
 - **Build Process**: Generates both CJS and ESM bundles
 
@@ -130,7 +130,7 @@ All major functionality works correctly:
 npm install @rdcp.dev/server
 
 // ✅ CommonJS usage
-const { adapters, auth } = require('@rdcp/server')
+const { adapters, auth } = require('@rdcp.dev/server')
 const app = express()
 app.use(adapters.express.createRDCPMiddleware({
   authenticator: auth.validateRDCPAuth
@@ -157,7 +157,7 @@ app.use(adapters.express.createRDCPMiddleware({
 
 **For Basic Authentication (API Key)**:
 ```javascript
-const { adapters, auth } = require('@rdcp/server')
+const { adapters, auth } = require('@rdcp.dev/server')
 
 // Set environment variable
 process.env.RDCP_API_KEY = 'your-32-character-or-longer-api-key'
@@ -169,7 +169,7 @@ const middleware = adapters.express.createRDCPMiddleware({
 
 **For Standard Authentication (JWT)**:
 ```javascript
-import { adapters } from '@rdcp/server'
+import { adapters } from '@rdcp.dev/server'
 
 const jwtAuth = (req) => {
   // Your JWT validation logic
@@ -183,7 +183,7 @@ const middleware = adapters.express.createRDCPMiddleware({
 
 **For Enterprise Authentication (mTLS)**:
 ```javascript
-import { adapters } from '@rdcp/server'
+import { adapters } from '@rdcp.dev/server'
 
 const mtlsAuth = (req) => {
   // Your certificate validation logic

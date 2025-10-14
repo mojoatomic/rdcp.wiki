@@ -91,7 +91,7 @@ Notes:
 
 ```javascript
 const express = require('express')
-const { adapters, auth } = require('@rdcp/server')
+const { adapters, auth } = require('@rdcp.dev/server')
 
 const app = express()
 app.use(express.json())
@@ -130,7 +130,7 @@ Notes:
 
 ```javascript
 const Fastify = require('fastify')
-const { adapters, auth } = require('@rdcp/server')
+const { adapters, auth } = require('@rdcp.dev/server')
 
 const fastify = Fastify({ logger: true })
 
@@ -172,7 +172,7 @@ Notes:
 ```javascript
 const Koa = require('koa')
 const bodyParser = require('koa-bodyparser')
-const { adapters, auth } = require('@rdcp/server')
+const { adapters, auth } = require('@rdcp.dev/server')
 
 const app = new Koa()
 
@@ -213,7 +213,7 @@ Notes:
 
 ```javascript
 // app/api/rdcp/[...rdcp]/route.js
-import { adapters, auth } from '@rdcp/server'
+import { adapters, auth } from '@rdcp.dev/server'
 
 const rdcpHandler = adapters.express.createRDCPMiddleware({
   authenticator: auth.validateRDCPAuth,
@@ -276,6 +276,88 @@ Or create a `.env` file:
 # .env
 RDCP_API_KEY="your-secure-32-plus-character-api-key-here"
 NODE_ENV="development"
+```
+
+## Client Usage Examples
+
+### JavaScript Fetch API
+
+For direct HTTP API consumption using standard `fetch()`:
+
+```javascript
+// Protocol discovery (no auth required)
+async function discoverRDCP() {
+  const response = await fetch('http://localhost:3000/.well-known/rdcp')
+  return response.json()
+}
+
+// Get current status
+async function getStatus() {
+  const response = await fetch('http://localhost:3000/rdcp/v1/status', {
+    headers: {
+      'X-API-Key': process.env.RDCP_API_KEY,
+      'X-RDCP-Auth-Method': 'api-key',
+      'X-RDCP-Client-ID': 'my-app',
+      'X-RDCP-Request-ID': crypto.randomUUID()
+    }
+  })
+  return response.json()
+}
+
+// Enable debug categories
+async function enableCategories(categories) {
+  const response = await fetch('http://localhost:3000/rdcp/v1/control', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'X-API-Key': process.env.RDCP_API_KEY,
+      'X-RDCP-Auth-Method': 'api-key',
+      'X-RDCP-Client-ID': 'my-app',
+      'X-RDCP-Request-ID': crypto.randomUUID()
+    },
+    body: JSON.stringify({
+      action: 'enable',
+      categories: categories
+    })
+  })
+  return response.json()
+}
+
+// Usage
+const discovery = await discoverRDCP()
+const status = await getStatus()
+const result = await enableCategories(['DATABASE', 'API_ROUTES'])
+```
+
+### Client SDK Usage
+
+For higher-level programmatic access:
+
+```javascript
+import { createRDCPClient } from '@rdcp.dev/client'
+
+// Initialize client
+const client = createRDCPClient({
+  baseUrl: 'http://localhost:3000',
+  headers: {
+    'X-API-Key': process.env.RDCP_API_KEY,
+    'X-RDCP-Auth-Method': 'api-key',
+    'X-RDCP-Client-ID': 'my-app'
+  }
+})
+
+// Discovery and control
+const capabilities = await client.discover()
+const status = await client.getStatus()
+
+// Enable categories with TTL
+await client.enable(['DATABASE', 'QUERIES'], {
+  temporary: true,
+  duration: '15m'
+})
+
+// Health check
+const health = await client.getHealth()
 ```
 
 ## Testing Your Setup

@@ -45,7 +45,7 @@ app.post('/rdcp/v1/control', authenticateRDCP, validateRequest, (req, res) => {
 
 ```javascript
 // SDK implementation - protocol compliant and maintainable
-const { adapters, auth } = require('@rdcp/server')
+const { adapters, auth } = require('@rdcp.dev/server')
 
 const rdcpMiddleware = adapters.express.createRDCPMiddleware({
   authenticator: auth.validateRDCPAuth
@@ -60,7 +60,7 @@ app.use(rdcpMiddleware)
 ### Step 1: Install the SDK
 
 ```bash
-npm install @rdcp/server
+npm install @rdcp.dev/server
 ```
 
 ### Step 2: Identify Your Current Implementation
@@ -126,7 +126,7 @@ app.get('/rdcp/v1/health', ...) // Remove
 Replace all manual endpoints with SDK middleware:
 
 ```javascript
-const { adapters, auth } = require('@rdcp/server')
+const { adapters, auth } = require('@rdcp.dev/server')
 
 // Use your existing debug configuration
 const rdcpMiddleware = adapters.express.createRDCPMiddleware({
@@ -165,7 +165,7 @@ app.post('/rdcp/v1/control', authenticateRDCP, (req, res) => {
 **After (SDK):**
 ```javascript
 const express = require('express')
-const { adapters, auth } = require('@rdcp/server')
+const { adapters, auth } = require('@rdcp.dev/server')
 
 const app = express()
 app.use(express.json())
@@ -204,7 +204,7 @@ fastify.get('/rdcp/v1/discovery', async (request, reply) => {
 **After (SDK):**
 ```javascript
 const Fastify = require('fastify')
-const { adapters, auth } = require('@rdcp/server')
+const { adapters, auth } = require('@rdcp.dev/server')
 
 const fastify = Fastify()
 
@@ -239,7 +239,7 @@ app.use(router.routes())
 **After (SDK):**
 ```javascript
 const Koa = require('koa')
-const { adapters, auth } = require('@rdcp/server')
+const { adapters, auth } = require('@rdcp.dev/server')
 
 const app = new Koa()
 
@@ -275,7 +275,7 @@ export default function handler(req, res) {
 **After (SDK - App Router):**
 ```javascript
 // app/api/rdcp/[...rdcp]/route.js
-import { adapters, auth } from '@rdcp/server'
+import { adapters, auth } from '@rdcp.dev/server'
 
 const rdcpHandler = adapters.express.createRDCPMiddleware({
   authenticator: auth.validateRDCPAuth
@@ -314,7 +314,7 @@ function authenticateRDCP(req, res, next) {
 
 **After (SDK Auth):**
 ```javascript
-const { auth } = require('@rdcp/server')
+const { auth } = require('@rdcp.dev/server')
 
 // Use built-in authentication (supports the same headers)
 const rdcpMiddleware = adapters.express.createRDCPMiddleware({
@@ -627,7 +627,7 @@ Expected: Same functionality with enhanced response format and audit trail.
 
 ## Migration Checklist
 
-- [ ] Install `@rdcp/server` SDK
+- [ ] Install `@rdcp.dev/server` SDK
 - [ ] Identify all manual RDCP endpoint implementations
 - [ ] Extract debug configuration and authentication logic
 - [ ] Remove manual endpoint implementations

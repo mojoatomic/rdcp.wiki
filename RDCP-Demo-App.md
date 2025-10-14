@@ -30,14 +30,14 @@ Implemented capabilities:
   - Script that executes framework examples against the running server
 
 Monorepo integration:
-- Local dependency on @rdcp/server and @rdcp.dev/otel-plugin (file: links) so the demo always runs against the actual code
+- Local dependency on @rdcp.dev/server and @rdcp.dev/otel-plugin (file: links) so the demo always runs against the actual code
 
 ---
 
 ## Project layout
 
 packages/rdcp-demo-app/
-- package.json – local deps on @rdcp/server, @rdcp.dev/otel-plugin; scripts for dev/otel/benchmark/examples
+- package.json – local deps on @rdcp.dev/server, @rdcp.dev/otel-plugin; scripts for dev/otel/benchmark/examples
 - src/
   - server.js – Express server wiring RDCP endpoints + business routes
   - opentelemetry.js – NodeSDK setup, OTLP exporter, RDCP plugin integration

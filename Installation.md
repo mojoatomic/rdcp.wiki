@@ -190,8 +190,8 @@ CMD ["npm", "start"]
 
 ### Common Installation Issues
 
-**Issue**: `Cannot find module '@rdcp/server'`
-**Solution**: Ensure you've run `npm install @rdcp/server` and the package is listed in your `package.json`
+**Issue**: `Cannot find module '@rdcp.dev/server'`
+**Solution**: Ensure you've run `npm install @rdcp.dev/server` and the package is listed in your `package.json`
 
 **Issue**: `RDCP_API_KEY must be at least 32 characters`  
 **Solution**: Set a longer API key in your environment variables

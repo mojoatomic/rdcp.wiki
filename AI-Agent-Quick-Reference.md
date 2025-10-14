@@ -29,7 +29,7 @@ curl -s http://localhost:16686/api/services | jq -r '.data[]'
 Install dependencies:
 ```bash path=null start=null
 # If consuming from npm registry
-npm install @rdcp/server
+npm install @rdcp.dev/server
 # Optional (if you use OpenTelemetry correlation)
 npm install @rdcp.dev/otel-plugin @opentelemetry/api
 ```
@@ -41,7 +41,7 @@ const {
   adapters,
   setTraceProvider,
   validateRDCPAuth
-} = require('@rdcp/server')
+} = require('@rdcp.dev/server')
 
 // Optional: enable OpenTelemetry correlation if you have OTel
 let hasOTel = false
@@ -243,7 +243,7 @@ Reference implementations (copy/paste ready)
 Validation patterns (server side)
 
 ```js path=null start=null
-const { createRDCPError } = require('@rdcp/server')
+const { createRDCPError } = require('@rdcp.dev/server')
 
 function handleControl(req, res) {
   const ok = /* validate request body against schema */ true

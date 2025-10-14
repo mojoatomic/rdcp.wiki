@@ -44,10 +44,10 @@ export RDCP_AUTH_LEVEL="basic"
 // Both import methods now work correctly!
 
 // ESM import (modern JavaScript)
-import { adapters, auth } from '@rdcp/server'
+import { adapters, auth } from '@rdcp.dev/server'
 
 // CommonJS import (Node.js standard)
-const { adapters, auth } = require('@rdcp/server')
+const { adapters, auth } = require('@rdcp.dev/server')
 
 // Use built-in API key authentication (same for both)
 const rdcpMiddleware = adapters.express.createRDCPMiddleware({
@@ -58,7 +58,7 @@ const rdcpMiddleware = adapters.express.createRDCPMiddleware({
 ### Custom API Key Authentication
 
 ```javascript
-const { adapters } = require('@rdcp/server')
+const { adapters } = require('@rdcp.dev/server')
 const crypto = require('crypto')
 
 const customAuth = async (req) => {
@@ -125,7 +125,7 @@ export JWT_SECRET="your-jwt-signing-secret-here"
 ### Implementation
 
 ```javascript
-const { adapters } = require('@rdcp/server')
+const { adapters } = require('@rdcp.dev/server')
 const jwt = require('jsonwebtoken')
 
 const jwtAuthenticator = async (req) => {
@@ -225,7 +225,7 @@ export JWT_SECRET="your-jwt-signing-secret-here"
 ### Implementation
 
 ```javascript
-const { adapters } = require('@rdcp/server')
+const { adapters } = require('@rdcp.dev/server')
 const { X509Certificate } = require('crypto')
 const jwt = require('jsonwebtoken')
 
@@ -509,7 +509,7 @@ Authentication failures return standard RDCP error format:
 
 ```javascript
 // test-auth.js
-const { auth } = require('@rdcp/server')
+const { auth } = require('@rdcp.dev/server')
 
 // Mock request with headers
 const testRequest = {
@@ -542,6 +542,127 @@ curl -H "X-API-Key: short" \
      -H "X-RDCP-Auth-Method: api-key" \
      -H "X-RDCP-Client-ID: test-client" \
      http://localhost:3000/rdcp/v1/status
+```
+
+### Client Authentication Examples
+
+#### Basic API Key Authentication
+
+```javascript
+// Using fetch() with API key authentication
+async function authenticatedRequest(endpoint, options = {}) {
+  const response = await fetch(`http://localhost:3000${endpoint}`, {
+    ...options,
+    headers: {
+      'X-API-Key': process.env.RDCP_API_KEY,
+      'X-RDCP-Auth-Method': 'api-key',
+      'X-RDCP-Client-ID': 'my-app',
+      'X-RDCP-Request-ID': crypto.randomUUID(),
+      ...options.headers
+    }
+  })
+  
+  if (!response.ok) {
+    const error = await response.json()
+    throw new Error(`RDCP Error: ${error.error?.code} - ${error.error?.message}`)
+  }
+  
+  return response.json()
+}
+
+// Usage examples
+const status = await authenticatedRequest('/rdcp/v1/status')
+const health = await authenticatedRequest('/rdcp/v1/health')
+
+const controlResult = await authenticatedRequest('/rdcp/v1/control', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({
+    action: 'enable',
+    categories: ['DATABASE', 'API_ROUTES']
+  })
+})
+```
+
+#### JWT Bearer Token Authentication
+
+```javascript
+// Using JWT tokens for standard security level
+async function jwtAuthenticatedRequest(endpoint, jwtToken, options = {}) {
+  const response = await fetch(`http://localhost:3000${endpoint}`, {
+    ...options,
+    headers: {
+      'Authorization': `Bearer ${jwtToken}`,
+      'X-RDCP-Auth-Method': 'bearer',
+      'X-RDCP-Client-ID': 'ops-dashboard',
+      'X-RDCP-Request-ID': crypto.randomUUID(),
+      'X-RDCP-Token-Type': 'jwt',
+      ...options.headers
+    }
+  })
+  
+  if (!response.ok) {
+    const error = await response.json()
+    if (error.error?.code === 'RDCP_AUTH_FAILED') {
+      throw new Error('JWT token expired or invalid')
+    }
+    throw new Error(`RDCP Error: ${error.error?.code}`)
+  }
+  
+  return response.json()
+}
+
+// Usage with JWT
+const jwtToken = process.env.JWT_TOKEN
+const status = await jwtAuthenticatedRequest('/rdcp/v1/status', jwtToken)
+```
+
+#### Client SDK with Authentication
+
+```javascript
+import { createRDCPClient } from '@rdcp.dev/client'
+
+// API Key client
+const apiKeyClient = createRDCPClient({
+  baseUrl: 'http://localhost:3000',
+  headers: {
+    'X-API-Key': process.env.RDCP_API_KEY,
+    'X-RDCP-Auth-Method': 'api-key',
+    'X-RDCP-Client-ID': 'my-app'
+  }
+})
+
+// JWT client
+const jwtClient = createRDCPClient({
+  baseUrl: 'http://localhost:3000',
+  headers: {
+    'Authorization': `Bearer ${process.env.JWT_TOKEN}`,
+    'X-RDCP-Auth-Method': 'bearer',
+    'X-RDCP-Client-ID': 'ops-dashboard'
+  }
+})
+
+// Multi-tenant client
+const tenantClient = createRDCPClient({
+  baseUrl: 'http://localhost:3000',
+  headers: {
+    'X-API-Key': process.env.RDCP_API_KEY,
+    'X-RDCP-Auth-Method': 'api-key',
+    'X-RDCP-Client-ID': 'tenant-app',
+    'X-RDCP-Tenant-ID': 'customer-123',
+    'X-RDCP-Isolation-Level': 'organization'
+  }
+})
+
+// Usage
+try {
+  const result = await apiKeyClient.enable(['DATABASE'])
+  console.log('Debug enabled:', result)
+} catch (error) {
+  if (error.code === 'RDCP_AUTH_REQUIRED') {
+    console.error('Authentication failed - check API key')
+  }
+}
 ```
 
 ## Next Steps

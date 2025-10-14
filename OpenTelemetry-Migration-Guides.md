@@ -36,7 +36,7 @@ app.get('/users/:id', async (req, res) => {
 **Goal**: Introduce structured, categorized logging without removing existing logs
 
 ```javascript
-const { RDCPClient } = require('@rdcp/server')
+const { RDCPClient } = require('@rdcp.dev/server')
 
 const rdcp = new RDCPClient({
   apiKey: process.env.RDCP_API_KEY || 'dev-key-32-characters-minimum-length'
@@ -166,7 +166,7 @@ app.get('/orders/:id', async (req, res) => {
 **Goal**: Keep Winston for persistent logging, add RDCP for runtime debug control
 
 ```javascript
-const { RDCPClient } = require('@rdcp/server')
+const { RDCPClient } = require('@rdcp.dev/server')
 
 // Keep existing Winston logger
 const logger = winston.createLogger({ /* existing config */ })
@@ -314,7 +314,7 @@ app.get('/products/:id', async (req, res) => {
 
 ```javascript
 // Keep existing OpenTelemetry setup exactly as-is
-const { RDCPClient } = require('@rdcp/server')
+const { RDCPClient } = require('@rdcp.dev/server')
 const { setupRDCPWithOpenTelemetry } = require('@rdcp.dev/otel-plugin')
 
 const rdcp = new RDCPClient({
@@ -409,7 +409,7 @@ app.get('/products/:id', async (req, res) => {
 const enableRDCP = process.env.ENABLE_RDCP === 'true' || process.env.NODE_ENV === 'development'
 
 if (enableRDCP) {
-  const { RDCPClient } = require('@rdcp/server')
+  const { RDCPClient } = require('@rdcp.dev/server')
 const { setupRDCPWithOpenTelemetry } = require('@rdcp.dev/otel-plugin')
   
   const rdcp = new RDCPClient({

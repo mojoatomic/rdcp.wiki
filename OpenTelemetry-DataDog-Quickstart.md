@@ -22,7 +22,7 @@ npm install @opentelemetry/sdk-node @opentelemetry/api \
   @opentelemetry/exporter-trace-otlp-http \
   @opentelemetry/instrumentation-http @opentelemetry/instrumentation-express \
   @opentelemetry/resources @opentelemetry/semantic-conventions \
-  express @rdcp/server @rdcp.dev/otel-plugin
+  express @rdcp.dev/server @rdcp.dev/otel-plugin
 ```
 
 2) Create otel-init.js (initialize OTel + Datadog OTLP HTTP)
@@ -63,7 +63,7 @@ sdk.start().then(() => {
 // server.js
 require('./otel-init') // initialize OTel before app code
 const express = require('express')
-const { RDCPClient } = require('@rdcp/server')
+const { RDCPClient } = require('@rdcp.dev/server')
 const { setupRDCPWithOpenTelemetry } = require('@rdcp.dev/otel-plugin')
 
 const app = express()

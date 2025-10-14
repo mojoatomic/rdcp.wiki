@@ -107,7 +107,7 @@ Choose your observability backend:
 ### Plugin Architecture Benefits
 ```
 ┌─────────────────┐    ┌──────────────────────┐
-│   @rdcp/server  │    │  @rdcp.dev/otel-plugin   │
+│   @rdcp.dev/server  │    │  @rdcp.dev/otel-plugin   │
 │                 │    │                      │
 │ ✅ Works standalone│    │ ✅ Optional enhancement│
 │ ✅ Zero OTel deps │    │ ✅ Peer dependencies   │
@@ -150,7 +150,7 @@ app.get('/users/:id', async (req, res) => {
 ### Next.js App Router
 ```javascript
 // app/api/users/route.js
-import { RDCPClient } from '@rdcp/server'
+import { RDCPClient } from '@rdcp.dev/server'
 import { setupRDCPWithOpenTelemetry } from '@rdcp.dev/otel-plugin'
 
 const rdcp = new RDCPClient({ /* config */ })

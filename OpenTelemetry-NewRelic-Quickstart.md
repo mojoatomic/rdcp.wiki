@@ -12,7 +12,7 @@ Prerequisites
   - Example: NEW_RELIC_LICENSE_KEY=NRII-... (keep secret)
 - Node.js 16+
 - Packages: @opentelemetry/sdk-node, @opentelemetry/exporter-otlp-http, @opentelemetry/instrumentation-http, @opentelemetry/instrumentation-express
-- RDCP packages: @rdcp/server and @rdcp.dev/otel-plugin
+- RDCP packages: @rdcp.dev/server and @rdcp.dev/otel-plugin
 
 1) Choose your New Relic region
 New Relic OTLP ingest endpoints:
@@ -81,7 +81,7 @@ const sdk = new NodeSDK({
 sdk.start()
 
 // RDCP + OpenTelemetry correlation
-const { RDCPClient } = require('@rdcp/server')
+const { RDCPClient } = require('@rdcp.dev/server')
 const { setupRDCPWithOpenTelemetry } = require('@rdcp.dev/otel-plugin')
 
 const rdcp = new RDCPClient({

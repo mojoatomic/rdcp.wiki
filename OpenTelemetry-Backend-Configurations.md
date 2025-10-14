@@ -112,7 +112,7 @@ const sdk = new NodeSDK({
 sdk.start()
 
 // RDCP setup with OpenTelemetry correlation
-const { debug, enableDebugCategories } = require('@rdcp/server')
+const { debug, enableDebugCategories } = require('@rdcp.dev/server')
 const { setupRDCPWithOpenTelemetry } = require('@rdcp.dev/otel-plugin')
 
 // Enable categories in development
@@ -219,7 +219,7 @@ const sdk = new NodeSDK({
 sdk.start()
 
 // RDCP setup with DataDog correlation
-const { debug, enableDebugCategories } = require('@rdcp/server')
+const { debug, enableDebugCategories } = require('@rdcp.dev/server')
 const { setupRDCPWithOpenTelemetry } = require('@rdcp.dev/otel-plugin')
 
 // Enable categories in development
@@ -382,7 +382,7 @@ function generateRequestId() {
 sdk.start()
 
 // RDCP with New Relic correlation
-const { RDCPClient } = require('@rdcp/server')
+const { RDCPClient } = require('@rdcp.dev/server')
 const { setupRDCPWithOpenTelemetry } = require('@rdcp.dev/otel-plugin')
 
 const rdcp = new RDCPClient({
@@ -570,7 +570,7 @@ const sdk = new NodeSDK({
 sdk.start()
 
 // RDCP with Honeycomb correlation
-const { RDCPClient } = require('@rdcp/server')
+const { RDCPClient } = require('@rdcp.dev/server')
 const { setupRDCPWithOpenTelemetry } = require('@rdcp.dev/otel-plugin')
 
 const rdcp = new RDCPClient({
@@ -696,7 +696,7 @@ const sdk = new NodeSDK({
 sdk.start()
 
 // RDCP with AWS X-Ray correlation
-const { RDCPClient } = require('@rdcp/server')
+const { RDCPClient } = require('@rdcp.dev/server')
 const { setupRDCPWithOpenTelemetry } = require('@rdcp.dev/otel-plugin')
 
 const rdcp = new RDCPClient({
@@ -899,7 +899,7 @@ function getInstrumentations(platform) {
 sdk.start()
 
 // RDCP setup
-const { RDCPClient } = require('@rdcp/server')
+const { RDCPClient } = require('@rdcp.dev/server')
 const { setupRDCPWithOpenTelemetry } = require('@rdcp.dev/otel-plugin')
 
 const rdcp = new RDCPClient({
