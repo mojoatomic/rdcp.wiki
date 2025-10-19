@@ -42,6 +42,13 @@
 - [[RDCP-Demo-App|RDCP Demo App]]
 
 
+### ✅ Conformance Kit
+- [[Conformance-Kit|Overview]]
+- [[Conformance-Setup|Setup (CLI/Docker/Action)]]
+- [[Conformance-Tags|Tags]]
+- [[Conformance-Reports|Reports]]
+- [[Conformance-Requirements|Requirements]]
+
 ### 📋 Protocol Reference
 - [Protocol Specification](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-protocol-specification.md)
 - [Implementation Guide](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-implementation-guide.md)

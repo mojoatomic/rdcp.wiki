@@ -129,7 +129,15 @@ Previous highlights (2025-09-20)
 
 See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (capabilities configuration and examples).
 
-## Documentation
+### Documentation
+
+#### Conformance Kit
+- [[Conformance-Kit|Conformance Kit Overview]]
+- [[Conformance-Setup|Setup (CLI, Docker, GitHub Action)]]
+- [[Conformance-Tags|Tag Taxonomy and Selection]]
+- [[Conformance-Reports|Reports (JSON, Markdown, JUnit, Badges)]]
+- [[Conformance-Requirements|Requirements Mapping]]
+- Badges: https://mojoatomic.github.io/rdcp/badges/rdcp-summary.svg
 
 ### Start Here
 - [[Quick-Start-Guide|Quick Start Guide]] — fresh-clone setup, build, and launch instructions (demo + admin)
