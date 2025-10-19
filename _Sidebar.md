@@ -48,6 +48,7 @@
 - [[Conformance-Tags|Conformance-Tags]]
 - [[Conformance-Reports|Conformance-Reports]]
 - [[Conformance-Requirements|Conformance-Requirements]]
+- [[Conformance-CLI|Conformance-CLI]]
 
 ### 📋 Protocol Reference
 - [Protocol Specification](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-protocol-specification.md)
