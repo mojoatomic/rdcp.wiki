@@ -133,10 +133,10 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 
 #### Conformance Kit
 - [[Conformance-Kit|Conformance-Kit]] - Conformance Kit Overview
-- [[Conformance-Setup|Setup (CLI, Docker, GitHub Action)]]
-- [[Conformance-Tags|Tag Taxonomy and Selection]]
-- [[Conformance-Reports|Reports (JSON, Markdown, JUnit, Badges)]]
-- [[Conformance-Requirements|Requirements Mapping]]
+- [[Conformance-Setup|Conformance-Setup]] - Setup (CLI, Docker, GitHub Action)
+- [[Conformance-Tags|Conformance-Tags]] - Tag Taxonomy and Selection
+- [[Conformance-Reports|Conformance-Reports]] - Reports (JSON, Markdown, JUnit, Badges)
+- [[Conformance-Requirements|Conformance-Requirements]] - Requirements Mapping
 - Badges: https://mojoatomic.github.io/rdcp/badges/rdcp-summary.svg
 
 ### Start Here
