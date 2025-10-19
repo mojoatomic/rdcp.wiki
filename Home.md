@@ -7,6 +7,7 @@
 [![npm: @rdcp.dev/server](https://img.shields.io/npm/v/%40rdcp.dev/server?label=%40rdcp.dev%2Fserver)](https://www.npmjs.com/package/@rdcp.dev/server)
 [![CI](https://img.shields.io/badge/CI-GitHub%20Actions-active)](TESTING-SUMMARY)
 [![Protocol Compliance](https://img.shields.io/badge/RDCP-v1.0%20Compliant-green)](PROTOCOL-COMPLIANCE-REPORT)
+[![RDCP Conformance](https://mojoatomic.github.io/rdcp/badges/rdcp-summary.svg)](https://mojoatomic.github.io/rdcp/badges/rdcp-summary.svg)
 
 > New: Read the in-depth RDCP Technical Analysis and Architecture Overview [[rdcp-technical-analysis]]
 
