@@ -17,6 +17,16 @@ GitHub Action
   with:
     base-url: http://service:3000
     include-tags: standard,bearer
+  id: rdcp
+
+# Use outputs in subsequent steps/jobs
+- run: |
+    echo "Pass rate: ${{ steps.rdcp.outputs.pass-rate }}%"
+    echo "Tests: ${{ steps.rdcp.outputs.tests-passed }}/${{ steps.rdcp.outputs.tests-total }}"
+
+# Gate deployment on pass-rate
+- if: ${{ steps.rdcp.outputs.pass-rate == '100' }}
+  run: echo "Conformance OK — proceed to deploy"
 ```
 
 Artifacts
