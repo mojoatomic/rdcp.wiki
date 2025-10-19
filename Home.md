@@ -132,7 +132,7 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 ### Documentation
 
 #### Conformance Kit
-- [[Conformance-Kit|Conformance Kit Overview]]
+- [[Conformance-Kit|Conformance-Kit]] - Conformance Kit Overview
 - [[Conformance-Setup|Setup (CLI, Docker, GitHub Action)]]
 - [[Conformance-Tags|Tag Taxonomy and Selection]]
 - [[Conformance-Reports|Reports (JSON, Markdown, JUnit, Badges)]]
