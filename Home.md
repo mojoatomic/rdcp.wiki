@@ -138,6 +138,7 @@ See: Error-Responses.md (error codes, rate-limit details) and Basic-Usage.md (ca
 - [[Conformance-Tags|Conformance-Tags]] - Tag Taxonomy and Selection
 - [[Conformance-Reports|Conformance-Reports]] - Reports (JSON, Markdown, JUnit, Badges)
 - [[Conformance-Requirements|Conformance-Requirements]] - Requirements Mapping
+- [[Conformance-CLI|Conformance CLI]] - Full CLI reference and examples
 - Badges: https://mojoatomic.github.io/rdcp/badges/rdcp-summary.svg
 
 ### Start Here
