@@ -43,11 +43,11 @@
 
 
 ### ✅ Conformance Kit
-- [[Conformance-Kit|Overview]]
-- [[Conformance-Setup|Setup (CLI/Docker/Action)]]
-- [[Conformance-Tags|Tags]]
-- [[Conformance-Reports|Reports]]
-- [[Conformance-Requirements|Requirements]]
+- [[Conformance-Kit|Conformance-Kit]]
+- [[Conformance-Setup|Conformance-Setup]]
+- [[Conformance-Tags|Conformance-Tags]]
+- [[Conformance-Reports|Conformance-Reports]]
+- [[Conformance-Requirements|Conformance-Requirements]]
 
 ### 📋 Protocol Reference
 - [Protocol Specification](https://github.com/mojoatomic/rdcp/blob/main/docs/rdcp-protocol-specification.md)
